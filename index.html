@@ -1,30 +1,37 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gabriel Weverton Soares — Arquitetura OT/IT (ISA-95), Automação Industrial &amp; Engenharia Backend</title>
-  <meta name="description" content="Portfólio técnico e currículo executivo de Gabriel Weverton Soares: 15 anos em Arquitetura OT/IT (ISA-95), Automação Industrial (CLP/SCADA · IEC 61131-3), Redes Multiprotocolo (IEC 61784), Engenharia Backend (TypeScript, Python, PostgreSQL) e fundamentos ISA/IEC 62443 e LGPD." />
-  <meta name="author" content="Gabriel Weverton Soares" />
-  <meta name="robots" content="index, follow" />
+  <meta name="description" content="Portfólio técnico e currículo executivo de Gabriel Weverton Soares: Arquitetura OT/IT (ISA-95), Automação Industrial (CLP/SCADA IEC 61131-3), Redes Multiprotocolo (IEC 61784), Segurança OT (ISA/IEC 62443) e Engenharia Backend &amp; APIs." />
   <link rel="canonical" href="https://gabrielwsoares.vercel.app/" />
 
-  <!-- Open Graph / LinkedIn / WhatsApp -->
+  <!-- Favicon & App Icons (logo-mark.png) -->
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/logo-mark.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/logo-mark.png" />
+  <meta name="theme-color" content="#070b12" />
+
+  <!-- Open Graph (og-cover.png) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
-  <meta property="og:url" content="https://gabrielwsoares.vercel.app/" />
   <meta property="og:site_name" content="Gabriel Weverton Soares" />
+  <meta property="og:url" content="https://gabrielwsoares.vercel.app/" />
   <meta property="og:title" content="Gabriel Weverton Soares — Arquitetura OT/IT &amp; Engenharia Backend" />
-  <meta property="og:description" content="15 anos conectando plantas industriais críticas à engenharia de software moderna. 6 ecossistemas de CLP (IEC 61131-3), 14 protocolos (IEC 61784), TypeScript, Python, PostgreSQL (RLS) e boas práticas ISA/IEC 62443 e LGPD." />
-  <meta property="og:image" content="https://gabrielwsoares.vercel.app/og-cover.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:description" content="15 anos conectando plantas industriais críticas à engenharia de software moderna. 6 ecossistemas de CLP, 14 protocolos industriais, Backend &amp; APIs." />
+  <meta property="og:image" content="https://gabrielwsoares.vercel.app/assets/og-cover.png" />
+  <meta property="og:image:secure_url" content="https://gabrielwsoares.vercel.app/assets/og-cover.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="756" />
+  <meta property="og:image:alt" content="Gabriel Weverton Soares — Arquitetura OT/IT &amp; Engenharia Backend" />
 
-  <!-- Twitter / X -->
+  <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Gabriel Weverton Soares — Arquitetura OT/IT &amp; Engenharia Backend" />
-  <meta name="twitter:description" content="Portfólio técnico e CV ATS interativo: 15 anos em plantas críticas (Ambev, Usina Jaciara, projetos ADM/Bunge/Cargill) e Engenharia Backend." />
-  <meta name="twitter:image" content="https://gabrielwsoares.vercel.app/og-cover.png" />
+  <meta name="twitter:description" content="15 anos conectando plantas industriais críticas à engenharia de software moderna. 6 ecossistemas de CLP, 14 protocolos industriais, Backend &amp; APIs." />
+  <meta name="twitter:image" content="https://gabrielwsoares.vercel.app/assets/og-cover.png" />
+  <meta name="twitter:image:alt" content="Gabriel Weverton Soares — Arquitetura OT/IT &amp; Engenharia Backend" />
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -33,13 +40,12 @@
     "@type": "Person",
     "name": "Gabriel Weverton Soares",
     "url": "https://gabrielwsoares.vercel.app/",
-    "jobTitle": "Arquiteto de Soluções OT/IT & Engenheiro de Software Backend",
-    "email": "mailto:gabriel.weverton.soares@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Cuiabá",
-      "addressRegion": "MT",
-      "addressCountry": "BR"
+    "image": "https://gabrielwsoares.vercel.app/assets/og-cover.png",
+    "jobTitle": "Arquiteto de Soluções OT/IT (ISA-95) & Engenheiro Backend",
+    "brand": {
+      "@type": "Brand",
+      "name": "Gabriel Weverton Soares",
+      "logo": "https://gabrielwsoares.vercel.app/assets/logo-mark.png"
     },
     "sameAs": [
       "https://www.linkedin.com/in/gabriel-weverton-soares",
@@ -50,2209 +56,1659 @@
   }
   </script>
 
-  <!-- Inline Geometric SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338BDF8'/%3E%3Cstop offset='100%25' stop-color='%2310B981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23060911'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='monospace' font-weight='700' font-size='21' fill='%23F8FAFC'%3EGWS%3C/text%3E%3C/svg%3E" />
-
-  <!-- Typography: Plus Jakarta Sans + Inter + JetBrains Mono (with instant system fallback) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    :root,
-    [data-theme="dark"] {
-      --bg: #060911;
-      --bg-elevated: #0c1220;
-      --surface: rgba(15, 23, 42, 0.72);
-      --surface-solid: #0f172a;
-      --surface-hover: rgba(23, 35, 62, 0.88);
-      --border: rgba(148, 163, 184, 0.14);
-      --border-strong: rgba(148, 163, 184, 0.28);
-      --grid-line: rgba(148, 163, 184, 0.045);
-      --text: #f8fafc;
-      --text-soft: #cbd5e1;
-      --text-muted: #94a3b8;
+    :root {
+      --bg: #070b12;
+      --bg-elev: #0d1420;
+      --bg-card: #101929;
+      --bg-card-hover: #142034;
+      --border: #1e2d45;
+      --border-strong: #2c4163;
+      --text: #e6edf7;
+      --text-muted: #93a4be;
+      --text-dim: #647794;
       --accent: #38bdf8;
-      --accent-strong: #7dd3fc;
-      --accent-dim: rgba(56, 189, 248, 0.11);
-      --accent-border: rgba(56, 189, 248, 0.34);
-      --emerald: #10b981;
-      --emerald-dim: rgba(16, 185, 129, 0.12);
-      --emerald-border: rgba(16, 185, 129, 0.34);
-      --indigo: #818cf8;
-      --indigo-dim: rgba(129, 140, 248, 0.12);
-      --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
-      --glass-bg: rgba(6, 9, 17, 0.78);
-      --btn-primary-bg: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
-      --btn-primary-text: #04101d;
-      --heading-gradient: linear-gradient(180deg, #ffffff 15%, #94a3b8 145%);
-      --radius-lg: 16px;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-2: #22d3ee;
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.12);
+      --amber: #fbbf24;
       --radius: 12px;
       --radius-sm: 8px;
-      --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    [data-theme="light"] {
-      --bg: #f8fafc;
-      --bg-elevated: #ffffff;
-      --surface: rgba(255, 255, 255, 0.9);
-      --surface-solid: #ffffff;
-      --surface-hover: #f1f5f9;
-      --border: rgba(15, 23, 42, 0.1);
-      --border-strong: rgba(15, 23, 42, 0.22);
-      --grid-line: rgba(15, 23, 42, 0.04);
-      --text: #0f172a;
-      --text-soft: #334155;
-      --text-muted: #64748b;
-      --accent: #0284c7;
-      --accent-strong: #0369a1;
-      --accent-dim: rgba(2, 132, 199, 0.08);
-      --accent-border: rgba(2, 132, 199, 0.28);
-      --emerald: #059669;
-      --emerald-dim: rgba(5, 150, 105, 0.09);
-      --emerald-border: rgba(5, 150, 105, 0.28);
-      --indigo: #4f46e5;
-      --indigo-dim: rgba(79, 70, 229, 0.08);
-      --shadow-card: 0 10px 30px -14px rgba(15, 23, 42, 0.12);
-      --glass-bg: rgba(248, 250, 252, 0.86);
-      --btn-primary-bg: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
-      --btn-primary-text: #ffffff;
-      --heading-gradient: linear-gradient(180deg, #0f172a 15%, #334155 140%);
+    body[data-track="backend"] {
+      --accent: #34d399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+      --accent-2: #38bdf8;
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     html {
       scroll-behavior: smooth;
       background: var(--bg);
       color: var(--text);
-      font-family: var(--font-sans);
+      font-family: var(--sans);
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
     }
 
     body {
-      margin: 0;
+      background:
+        radial-gradient(900px 500px at 85% -5%, rgba(56, 189, 248, 0.08), transparent 60%),
+        radial-gradient(700px 420px at 10% 10%, rgba(34, 211, 238, 0.05), transparent 55%),
+        var(--bg);
       min-height: 100vh;
-      line-height: 1.62;
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(960px 460px at 82% -8%, rgba(56, 189, 248, 0.11), transparent 62%),
-        radial-gradient(740px 380px at 8% 4%, rgba(16, 185, 129, 0.07), transparent 60%),
-        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
-      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    [data-theme="light"] body {
-      background-image:
-        radial-gradient(920px 420px at 82% -8%, rgba(2, 132, 199, 0.08), transparent 62%),
-        radial-gradient(680px 340px at 8% 4%, rgba(5, 150, 105, 0.05), transparent 60%),
-        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    body[data-track="backend"] {
+      background:
+        radial-gradient(900px 500px at 85% -5%, rgba(52, 211, 153, 0.08), transparent 60%),
+        radial-gradient(700px 420px at 10% 10%, rgba(56, 189, 248, 0.05), transparent 55%),
+        var(--bg);
     }
 
     a {
-      color: var(--accent);
+      color: inherit;
       text-decoration: none;
-      transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
-    }
-    a:hover { color: var(--accent-strong); }
-
-    /* Reading Progress Bar */
-    .scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 0%;
-      height: 2.5px;
-      background: linear-gradient(90deg, var(--accent), var(--emerald), var(--indigo));
-      z-index: 100;
-      pointer-events: none;
-      transition: width 0.08s linear;
     }
 
-    /* Sticky Glass Navigation Bar */
-    .topbar {
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .site-header {
       position: sticky;
       top: 0;
-      z-index: 60;
-      backdrop-filter: blur(18px) saturate(150%);
-      -webkit-backdrop-filter: blur(18px) saturate(150%);
-      background: var(--glass-bg);
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(7, 11, 18, 0.86);
       border-bottom: 1px solid var(--border);
     }
 
-    .topbar-inner {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 11px 22px;
+    .nav-wrap {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 8px 0;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      font-family: var(--font-display);
       font-weight: 700;
-      font-size: 0.94rem;
-      color: var(--text);
-      letter-spacing: -0.02em;
-      white-space: nowrap;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
     }
-    .brand:hover { color: var(--text); }
 
-    .brand-mark {
-      display: inline-flex;
+    .brand-logo-full {
+      display: block;
+      height: 50px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+      mix-blend-mode: lighten;
+    }
+
+    .brand-logo-compact {
+      display: none;
       align-items: center;
-      justify-content: center;
-      padding: 4px 8px;
-      border-radius: 7px;
-      background: linear-gradient(135deg, var(--accent-dim), var(--emerald-dim));
-      border: 1px solid var(--accent-border);
-      color: var(--accent);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
+      gap: 9px;
+    }
+
+    .brand-logo-compact img {
+      display: block;
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 4px;
-    }
-
-    .nav-link {
-      font-size: 0.81rem;
-      font-weight: 500;
+      gap: 18px;
+      font-size: 0.875rem;
       color: var(--text-muted);
-      padding: 5px 10px;
-      border-radius: 7px;
-      transition: all 0.16s ease;
-    }
-    .nav-link:hover,
-    .nav-link.active {
-      color: var(--text);
-      background: var(--accent-dim);
     }
 
-    .controls {
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-controls {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
-    .track-switch {
+    .track-switcher {
       display: inline-flex;
-      padding: 3px;
-      background: var(--bg-elevated);
+      background: var(--bg-elev);
       border: 1px solid var(--border);
-      border-radius: 9px;
-      gap: 2px;
+      border-radius: 999px;
+      padding: 3px;
     }
 
     .track-btn {
-      appearance: none;
-      border: 1px solid transparent;
+      border: none;
       background: transparent;
       color: var(--text-muted);
-      font-family: var(--font-sans);
+      font-family: var(--sans);
       font-size: 0.78rem;
       font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
       cursor: pointer;
-      transition: all 0.18s ease;
-      white-space: nowrap;
-    }
-    .track-btn:hover { color: var(--text); }
-    .track-btn.active {
-      background: var(--accent-dim);
-      border-color: var(--accent-border);
-      color: var(--accent);
-      box-shadow: 0 2px 10px rgba(56, 189, 248, 0.12);
+      transition: all 0.2s ease;
     }
 
-    .btn-icon {
+    .track-btn.active {
+      background: var(--accent);
+      color: #061018;
+    }
+
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      color: var(--text-soft);
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-    .btn-icon:hover {
-      border-color: var(--accent-border);
-      color: var(--accent);
-      background: var(--accent-dim);
-    }
-
-    .btn-print {
-      display: inline-flex;
-      align-items: center;
       gap: 7px;
-      padding: 8px 13px;
-      border-radius: 8px;
-      border: 1px solid transparent;
-      background: var(--btn-primary-bg);
-      color: var(--btn-primary-text);
-      font-family: var(--font-sans);
-      font-size: 0.79rem;
-      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+      font-weight: 600;
       cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
-      white-space: nowrap;
-    }
-    .btn-print:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 8px 22px -6px rgba(56, 189, 248, 0.5);
-      filter: brightness(1.06);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text);
+      transition: all 0.18s ease;
+      font-family: var(--sans);
     }
 
-    /* Main Container */
-    .container {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 42px 22px 72px;
+    .btn:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent);
     }
 
-    /* Scroll Reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #061018;
     }
 
-    /* Hero Section */
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      background: var(--accent);
+      color: #061018;
+    }
+
+    /* Hero */
     .hero {
-      padding-bottom: 36px;
-      margin-bottom: 36px;
-      border-bottom: 1px solid var(--border);
+      padding: 48px 0 36px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.38fr) minmax(300px, 0.92fr);
+      grid-template-columns: 1.35fr 0.95fr;
       gap: 28px;
-      align-items: start;
+      align-items: stretch;
     }
 
-    .status-pill {
+    .hero-grid > * {
+      min-width: 0;
+    }
+
+    .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      padding: 5px 13px;
+      gap: 8px;
+      padding: 5px 12px;
       border-radius: 999px;
-      background: var(--emerald-dim);
-      border: 1px solid var(--emerald-border);
-      color: var(--emerald);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elev);
+      color: var(--text-muted);
       font-size: 0.78rem;
-      font-weight: 600;
-      margin-bottom: 18px;
+      font-weight: 500;
+      margin-bottom: 16px;
     }
 
-    .status-dot {
-      width: 8px;
-      height: 8px;
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: var(--emerald);
-      position: relative;
-    }
-    .status-dot::after {
-      content: "";
-      position: absolute;
-      inset: -4px;
-      border-radius: 50%;
-      border: 1.5px solid var(--emerald);
-      opacity: 0.55;
-      animation: pulseRing 2.1s cubic-bezier(0.24, 0, 0.38, 1) infinite;
-    }
-
-    @keyframes pulseRing {
-      0% { transform: scale(0.75); opacity: 0.7; }
-      75%, 100% { transform: scale(1.7); opacity: 0; }
+      box-shadow: 0 0 8px var(--emerald);
     }
 
     h1 {
-      margin: 0 0 10px;
-      font-family: var(--font-display);
-      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      font-size: clamp(2rem, 3.8vw, 3rem);
       font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.035em;
-      background: var(--heading-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 12px;
     }
 
-    .headline {
-      margin: 0 0 18px;
-      font-size: clamp(0.98rem, 1.75vw, 1.12rem);
-      font-weight: 600;
+    .hero-role {
+      font-size: 1.05rem;
       color: var(--accent);
-      line-height: 1.48;
-      max-width: 68ch;
+      font-weight: 600;
+      margin-bottom: 14px;
     }
 
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px 12px;
-      font-size: 0.83rem;
+    .hero-summary {
       color: var(--text-muted);
+      font-size: 0.96rem;
+      max-width: 66ch;
       margin-bottom: 20px;
-      font-family: var(--font-mono);
-    }
-    .meta-row a { color: var(--text-soft); }
-    .meta-row a:hover { color: var(--accent); text-decoration: underline; }
-    .meta-row .sep {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .meta-row .sep::before {
-      content: "/";
-      color: var(--border-strong);
-      font-weight: 600;
     }
 
-    .quick-actions {
+    .contact-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-
-    .action-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 8px 13px;
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: var(--font-sans);
+      gap: 8px 14px;
       font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-      backdrop-filter: blur(8px);
-      transition: all 0.18s ease;
-    }
-    .action-link svg { opacity: 0.85; flex-shrink: 0; }
-    .action-link:hover {
-      background: var(--surface-hover);
-      border-color: var(--accent-border);
-      color: var(--accent);
-      transform: translateY(-1px);
-    }
-    .action-link.primary-cta {
-      background: var(--accent-dim);
-      border-color: var(--accent-border);
-      color: var(--accent);
-    }
-    .action-link.lattes-cta {
-      background: var(--indigo-dim);
-      border-color: rgba(129, 140, 248, 0.34);
-      color: var(--indigo);
-    }
-    .action-link.lattes-cta:hover {
-      border-color: var(--indigo);
-      color: var(--text);
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
     }
 
-    .summary-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
+    .contact-strip a:hover {
+      color: var(--accent);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    /* Profile Terminal Card */
+    .terminal-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
       border-radius: var(--radius);
-      padding: 18px 20px;
-      color: var(--text-soft);
-      font-size: 0.94rem;
-      box-shadow: var(--shadow-card);
-    }
-    .summary-box p { margin: 0 0 10px; }
-    .summary-box p:last-child { margin-bottom: 0; }
-
-    /* Hero Engineering Spec Card (Right Column) */
-    .spec-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
       overflow: hidden;
-      box-shadow: var(--shadow-card);
-      backdrop-filter: blur(12px);
+      display: flex;
+      flex-direction: column;
     }
 
-    .spec-header {
+    .terminal-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 11px 16px;
-      background: var(--bg-elevated);
+      padding: 10px 14px;
+      background: #0a101a;
       border-bottom: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
+      font-family: var(--mono);
+      font-size: 0.78rem;
       color: var(--text-muted);
     }
 
-    .window-dots {
+    .terminal-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .terminal-brand-icon {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .dots {
       display: inline-flex;
       gap: 6px;
-      align-items: center;
     }
-    .window-dots span {
+
+    .dots span {
       width: 9px;
       height: 9px;
       border-radius: 50%;
       background: var(--border-strong);
     }
-    .window-dots span:nth-child(1) { background: rgba(248, 113, 113, 0.75); }
-    .window-dots span:nth-child(2) { background: rgba(251, 191, 36, 0.75); }
-    .window-dots span:nth-child(3) { background: rgba(16, 185, 129, 0.8); }
 
-    .spec-body {
+    .terminal-body {
       padding: 16px 18px;
-      font-family: var(--font-mono);
-      font-size: 0.77rem;
-      line-height: 1.65;
+      display: grid;
+      gap: 9px;
+      font-family: var(--mono);
+      font-size: 0.79rem;
+      flex: 1;
     }
 
-    .spec-row {
+    .kv-row {
       display: flex;
       justify-content: space-between;
       gap: 12px;
-      padding: 6px 0;
+      padding-bottom: 8px;
       border-bottom: 1px dashed var(--border);
     }
-    .spec-row:last-child { border-bottom: none; }
-    .spec-key { color: var(--text-muted); white-space: nowrap; }
-    .spec-val { color: var(--text); text-align: right; font-weight: 500; }
-    .spec-val.accent { color: var(--accent); }
-    .spec-val.emerald { color: var(--emerald); }
 
-    .spec-footer {
-      padding: 12px 18px;
-      background: var(--bg-elevated);
-      border-top: 1px solid var(--border);
+    .kv-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .kv-key {
+      color: var(--text-dim);
+      white-space: nowrap;
+    }
+
+    .kv-val {
+      color: var(--text);
+      text-align: right;
+    }
+
+    .kv-val.accent {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .terminal-foot {
       display: flex;
+      justify-content: space-between;
       flex-wrap: wrap;
       gap: 8px;
-      align-items: center;
-      justify-content: space-between;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-    }
-
-    .cred-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 8px;
-      border-radius: 6px;
-      background: var(--surface-solid);
-      border: 1px solid var(--border);
-      color: var(--text-soft);
-      font-weight: 500;
-    }
-    .cred-badge:hover {
-      border-color: var(--accent-border);
+      padding: 11px 16px;
+      border-top: 1px solid var(--border);
+      background: #0a101a;
+      font-family: var(--mono);
+      font-size: 0.74rem;
       color: var(--accent);
     }
 
-    /* Interactive Card Spotlight Base */
-    .spotlight-card {
-      position: relative;
-      overflow: hidden;
+    .terminal-foot a:hover {
+      text-decoration: underline;
     }
-    .spotlight-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(56, 189, 248, 0.08), transparent 60%);
-      opacity: 0;
-      transition: opacity 0.25s ease;
-      pointer-events: none;
-    }
-    .spotlight-card:hover::before { opacity: 1; }
 
-    /* KPI Bento Grid */
+    /* KPI Grid */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 14px;
-      margin-bottom: 46px;
+      margin: 28px auto 0;
     }
 
     .kpi-card {
-      background: var(--surface);
+      background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 18px 20px;
-      box-shadow: var(--shadow-card);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-    .kpi-card:hover {
-      border-color: var(--accent-border);
-      transform: translateY(-2px);
+      padding: 18px;
+      min-width: 0;
+      overflow-wrap: break-word;
     }
 
-    .kpi-kicker {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+    .kpi-tag {
+      font-family: var(--mono);
+      font-size: 0.71rem;
       color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       margin-bottom: 6px;
-      font-weight: 600;
     }
 
-    .kpi-value {
-      font-family: var(--font-display);
-      font-size: 1.48rem;
+    .kpi-num {
+      font-size: 1.38rem;
       font-weight: 800;
-      color: var(--text);
-      letter-spacing: -0.025em;
-      line-height: 1.15;
+      letter-spacing: -0.02em;
       margin-bottom: 6px;
     }
 
-    .kpi-label {
-      font-size: 0.8rem;
+    .kpi-desc {
+      font-size: 0.82rem;
       color: var(--text-muted);
-      line-height: 1.45;
     }
 
-    /* Section Headers */
-    section { margin-bottom: 52px; scroll-margin-top: 84px; }
+    /* Sections */
+    .section {
+      padding: 34px 0;
+      border-top: 1px solid var(--border);
+    }
 
     .section-head {
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       justify-content: space-between;
-      gap: 12px;
+      gap: 16px;
+      margin-bottom: 22px;
       flex-wrap: wrap;
-      margin-bottom: 20px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
     }
 
-    .section-title-group {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .section-num {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
+    .section-index {
+      font-family: var(--mono);
+      font-size: 0.76rem;
       color: var(--accent);
-      background: var(--accent-dim);
-      border: 1px solid var(--accent-border);
-      padding: 2px 8px;
-      border-radius: 6px;
+      margin-bottom: 4px;
     }
 
-    .section-title {
-      margin: 0;
-      font-family: var(--font-display);
-      font-size: 1.16rem;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-      color: var(--text);
+    h2 {
+      font-size: 1.48rem;
+      font-weight: 750;
+      letter-spacing: -0.02em;
     }
 
-    .section-tag {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
+    .section-meta {
+      font-size: 0.84rem;
       color: var(--text-muted);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      padding: 4px 10px;
-      border-radius: 999px;
     }
 
-    /* Interactive OT/IT Architecture Explorer (Purdue / ISA-95) */
-    .arch-wrapper {
+    /* Purdue Interactive Map */
+    .purdue-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+      grid-template-columns: 1.05fr 1fr;
       gap: 18px;
       align-items: stretch;
     }
 
-    .arch-layers {
-      display: flex;
-      flex-direction: column;
+    .layer-stack {
+      display: grid;
       gap: 10px;
     }
 
-    .arch-layer-btn {
-      appearance: none;
+    .layer-btn {
       width: 100%;
       text-align: left;
-      background: var(--surface);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      color: var(--text);
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      transition: all 0.2s ease;
-      position: relative;
+      gap: 12px;
+      transition: all 0.18s ease;
+      font-family: var(--sans);
     }
-    .arch-layer-btn:hover {
+
+    .layer-btn:hover {
       border-color: var(--border-strong);
-      background: var(--surface-hover);
+      background: var(--bg-card-hover);
     }
-    .arch-layer-btn.active {
+
+    .layer-btn.active {
       border-color: var(--accent);
-      background: linear-gradient(90deg, var(--accent-dim), var(--surface));
-      box-shadow: 0 0 0 1px var(--accent-border), var(--shadow-card);
+      background: var(--accent-soft);
     }
 
     .layer-level {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 6px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      font-weight: 600;
       color: var(--accent);
-      white-space: nowrap;
-    }
-    .arch-layer-btn.active .layer-level {
-      background: var(--accent);
-      color: var(--btn-primary-text);
-      border-color: var(--accent);
+      min-width: 60px;
     }
 
-    .layer-info { flex: 1; min-width: 0; }
-    .layer-title {
-      font-family: var(--font-display);
-      font-size: 0.93rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 2px;
+    .layer-name {
+      font-weight: 650;
+      font-size: 0.91rem;
+      flex: 1;
     }
-    .layer-sub {
-      font-size: 0.78rem;
+
+    .layer-pill {
+      font-family: var(--mono);
+      font-size: 0.7rem;
       color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 999px;
     }
 
-    .arch-detail {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 22px 24px;
-      box-shadow: var(--shadow-card);
+    .layer-detail {
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 16px;
     }
 
-    .arch-detail-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .arch-detail-badge {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--emerald);
-      background: var(--emerald-dim);
-      border: 1px solid var(--emerald-border);
-      padding: 3px 10px;
-      border-radius: 999px;
-    }
-
-    .arch-detail h3 {
-      margin: 8px 0 6px;
-      font-family: var(--font-display);
+    .layer-detail h3 {
       font-size: 1.15rem;
-      color: var(--text);
+      margin: 6px 0 10px;
     }
 
-    .arch-detail p {
-      margin: 0;
+    .layer-detail p {
       font-size: 0.9rem;
-      color: var(--text-soft);
-    }
-
-    .arch-meta-box {
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      font-size: 0.83rem;
-      color: var(--text-soft);
-    }
-    .arch-meta-box strong {
-      color: var(--text);
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    /* Skills Toolbar & Grid */
-    .skills-toolbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 16px;
-    }
-
-    .search-wrap {
-      position: relative;
-      flex: 1;
-      min-width: 240px;
-      max-width: 420px;
-    }
-    .search-wrap svg {
-      position: absolute;
-      left: 12px;
-      top: 50%;
-      transform: translateY(-50%);
       color: var(--text-muted);
-      pointer-events: none;
+      margin-bottom: 14px;
     }
 
-    .skill-search {
-      width: 100%;
-      padding: 9px 14px 9px 36px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 0.84rem;
-      outline: none;
-      transition: border-color 0.16s ease, box-shadow 0.16s ease;
-    }
-    .skill-search:focus {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px var(--accent-dim);
-    }
-    .skill-search::placeholder { color: var(--text-muted); }
-
-    .search-count {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--text-muted);
-    }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .skill-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow-card);
-      transition: border-color 0.18s ease, opacity 0.2s ease;
-    }
-    .skill-card:hover { border-color: var(--border-strong); }
-    .skill-card.dimmed { opacity: 0.35; }
-
-    .skill-card h3 {
-      margin: 0 0 12px;
-      font-family: var(--font-display);
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .chip-group {
+    .tag-list {
       display: flex;
       flex-wrap: wrap;
       gap: 7px;
     }
 
-    .chip {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
+    .tag {
+      font-family: var(--mono);
+      font-size: 0.73rem;
       padding: 4px 9px;
       border-radius: 6px;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      color: var(--text-soft);
-      transition: all 0.16s ease;
+      color: var(--text);
     }
-    .chip.highlight {
-      background: var(--accent-dim);
-      border-color: var(--accent-border);
+
+    .tag.highlight {
+      border-color: var(--accent);
       color: var(--accent);
-      font-weight: 500;
+      background: var(--accent-soft);
     }
-    .chip.match {
-      background: var(--emerald-dim);
-      border-color: var(--emerald);
-      color: var(--emerald);
-      font-weight: 700;
-      transform: scale(1.03);
+
+    /* Skills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
     }
-    .chip.muted { opacity: 0.28; }
 
-    .skill-text-print { display: none; }
+    .filter-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text-muted);
+      cursor: pointer;
+      font-family: var(--sans);
+    }
 
-    .agnostic-note {
-      margin-top: 16px;
-      padding: 14px 18px;
+    .filter-chip.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .skill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      background: linear-gradient(90deg, var(--accent-dim), transparent);
-      border: 1px solid var(--accent-border);
-      color: var(--text-soft);
-      font-size: 0.87rem;
+      padding: 18px;
     }
-    .agnostic-note strong { color: var(--text); }
+
+    .skill-card.dimmed {
+      opacity: 0.45;
+    }
+
+    .skill-card h3 {
+      font-size: 0.96rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .skill-scope {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
 
     /* Experience Timeline */
-    .exp-list {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      padding-left: 26px;
-    }
-    .exp-list::before {
-      content: "";
-      position: absolute;
-      left: 7px;
-      top: 10px;
-      bottom: 10px;
-      width: 2px;
-      background: linear-gradient(180deg, var(--emerald), var(--accent) 45%, var(--border) 100%);
-      border-radius: 2px;
+    .timeline {
+      display: grid;
+      gap: 14px;
     }
 
     .exp-card {
-      position: relative;
-      background: var(--surface);
+      background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 22px 24px;
-      box-shadow: var(--shadow-card);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-    .exp-card:hover {
-      border-color: var(--border-strong);
-      transform: translateX(3px);
+      padding: 18px 20px;
+      border-left: 3px solid var(--border-strong);
     }
 
-    .exp-card::after {
-      content: "";
-      position: absolute;
-      left: -24px;
-      top: 26px;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: var(--bg);
-      border: 2.5px solid var(--accent);
-      box-shadow: 0 0 0 4px var(--bg);
-    }
-    .exp-card.is-current::after {
-      border-color: var(--emerald);
-      background: var(--emerald);
-      box-shadow: 0 0 0 4px var(--bg), 0 0 12px rgba(16, 185, 129, 0.7);
+    .exp-card.featured-track {
+      border-left-color: var(--accent);
     }
 
-    .exp-header {
+    .exp-head {
       display: flex;
-      align-items: flex-start;
       justify-content: space-between;
-      gap: 10px 16px;
+      align-items: flex-start;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 12px;
-    }
-
-    .exp-role-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-
-    .exp-role {
-      font-family: var(--font-display);
-      font-size: 1.04rem;
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.3;
+      margin-bottom: 6px;
     }
 
     .exp-company {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    .exp-date {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      padding: 4px 10px;
-      border-radius: 6px;
-      white-space: nowrap;
-    }
-    .exp-card.is-current .exp-date {
-      color: var(--emerald);
-      border-color: var(--emerald-border);
-      background: var(--emerald-dim);
-    }
-
-    .exp-bullets {
-      margin: 0;
-      padding-left: 18px;
-      color: var(--text-soft);
-      font-size: 0.91rem;
-    }
-    .exp-bullets li { margin-bottom: 7px; }
-    .exp-bullets li:last-child { margin-bottom: 0; }
-    .exp-bullets li::marker { color: var(--accent); }
-
-    .exp-stack {
-      margin-top: 14px;
-      padding-top: 11px;
-      border-top: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    /* Engagement Formats */
-    .engage-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .engage-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      box-shadow: var(--shadow-card);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-    .engage-card:hover {
-      border-color: var(--accent-border);
-      transform: translateY(-2px);
-    }
-
-    .engage-badge {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 1.02rem;
       font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--accent-dim);
-      border: 1px solid var(--accent-border);
+      color: var(--text);
+    }
+
+    .exp-role {
+      font-size: 0.89rem;
+      font-weight: 600;
       color: var(--accent);
       margin-bottom: 8px;
     }
 
-    .engage-card h3 {
-      margin: 0 0 8px;
-      font-family: var(--font-display);
-      font-size: 1.05rem;
+    .exp-meta {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .exp-summary {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .exp-bullets {
+      padding-left: 18px;
+      margin-bottom: 12px;
+      display: grid;
+      gap: 5px;
+      font-size: 0.86rem;
       color: var(--text);
     }
 
-    .engage-card p {
-      margin: 0 0 12px;
-      font-size: 0.89rem;
-      color: var(--text-soft);
-    }
-
-    .engage-card ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 0.87rem;
-      color: var(--text-muted);
-    }
-    .engage-card li { margin-bottom: 5px; }
-    .engage-card li::marker { color: var(--emerald); }
-
-    .engage-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-top: 4px;
-    }
-    .engage-cta:hover { text-decoration: underline; }
-
-    /* Education & Credentials Bento */
-    .edu-list {
+    /* Engagement Formats */
+    .engagement-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 16px;
     }
 
-    .edu-card {
-      background: var(--surface);
+    .engagement-card {
+      background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 20px 22px;
-      box-shadow: var(--shadow-card);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
     }
-    .edu-card.full-span { grid-column: 1 / -1; }
 
-    .edu-card h3 {
-      margin: 0 0 8px;
-      font-family: var(--font-display);
-      font-size: 0.99rem;
-      color: var(--text);
+    .engagement-card h3 {
+      font-size: 1.08rem;
+      margin: 6px 0 8px;
+    }
+
+    .engagement-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .engagement-card ul {
+      padding-left: 18px;
+      font-size: 0.86rem;
+      display: grid;
+      gap: 6px;
+    }
+
+    .action-link {
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .action-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .edu-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .edu-head h3 {
+      font-size: 1.02rem;
+    }
+
+    .edu-period {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--accent);
     }
 
     .edu-card p {
-      margin: 0 0 10px;
-      font-size: 0.89rem;
-      color: var(--text-soft);
+      font-size: 0.88rem;
+      color: var(--text-muted);
     }
 
-    .edu-meta {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--text-muted);
+    .edu-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 14px;
-      align-items: center;
-    }
-    .edu-meta a {
+      gap: 14px;
+      margin-top: 12px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
       color: var(--accent);
-      font-weight: 600;
+    }
+
+    .edu-links a:hover {
+      text-decoration: underline;
     }
 
     /* Footer */
     footer {
-      margin-top: 48px;
-      padding-top: 24px;
       border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
+      padding: 26px 0 38px;
       font-size: 0.82rem;
-      color: var(--text-muted);
+      color: var(--text-dim);
+    }
+
+    .footer-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-brand img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      display: block;
     }
 
     .footer-links {
       display: flex;
-      flex-wrap: wrap;
       gap: 16px;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
     }
 
     /* Toast */
     .toast {
       position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: var(--surface-solid);
-      color: var(--text);
+      bottom: 20px;
+      right: 20px;
+      background: var(--bg-card);
       border: 1px solid var(--accent);
-      padding: 11px 16px;
-      border-radius: 10px;
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
       font-size: 0.84rem;
-      font-weight: 600;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+      font-weight: 500;
       opacity: 0;
       pointer-events: none;
       transform: translateY(10px);
-      transition: all 0.22s ease;
-      z-index: 120;
-    }
-    .toast.show { opacity: 1; transform: translateY(0); }
-
-    /* Responsive Breakpoints */
-    @media (max-width: 980px) {
-      .nav-links { display: none; }
-      .hero-grid { grid-template-columns: 1fr; }
-      .arch-wrapper { grid-template-columns: 1fr; }
-      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      transition: all 0.2s ease;
+      z-index: 100;
     }
 
-    @media (max-width: 720px) {
-      .topbar-inner { flex-wrap: wrap; justify-content: center; padding: 10px 14px; }
-      .controls { width: 100%; justify-content: center; flex-wrap: wrap; }
-      .skills-grid, .engage-grid, .edu-list { grid-template-columns: 1fr; }
-      .exp-list { padding-left: 18px; }
-      .exp-card::after { left: -16px; width: 10px; height: 10px; }
-      .container { padding: 26px 16px 56px; }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
     }
 
-    @media (max-width: 480px) {
-      .kpi-grid { grid-template-columns: 1fr; }
-      .track-switch { flex: 1; }
-      .track-btn { flex: 1; text-align: center; padding: 6px 8px; font-size: 0.75rem; }
-      .btn-print { width: 100%; justify-content: center; }
-    }
-
-    /* =====================================================
-       ATS-COMPLIANT PRINT STYLESHEET (1-COLUMN CLEAN WHITE)
-       ===================================================== */
-    @media print {
-      @page { margin: 11mm 12mm; size: A4; }
-
-      html, body {
-        background: #ffffff !important;
-        background-image: none !important;
-        color: #111111 !important;
-        font-family: Arial, Calibri, "Helvetica Neue", sans-serif !important;
-        font-size: 9.1pt !important;
-        line-height: 1.35 !important;
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid, .purdue-grid, .skills-grid, .engagement-grid {
+        grid-template-columns: 1fr;
       }
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .nav-links {
+        display: none;
+      }
+    }
 
-      .scroll-progress,
-      .topbar,
-      .status-pill,
-      .quick-actions,
-      .spec-card,
+    @media (max-width: 560px) {
+      .brand-logo-full {
+        display: none;
+      }
+      .brand-logo-compact {
+        display: inline-flex;
+      }
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+      .exp-meta {
+        text-align: left;
+      }
+    }
+
+    /* Print — Clean single-column ATS PDF */
+    @media print {
+      @page {
+        margin: 14mm;
+      }
+      body, html {
+        background: #ffffff !important;
+        color: #111827 !important;
+        font-size: 10pt;
+        line-height: 1.4;
+      }
+      .site-header,
+      .hero-actions,
+      .track-switcher,
+      .filter-bar,
+      .layer-stack,
+      .action-link,
+      .footer-links,
+      .footer-brand img,
+      .terminal-brand-icon,
+      .toast,
       .kpi-grid,
-      .arch-section,
-      .skills-toolbar,
-      .section-num,
-      .section-tag,
-      .chip-group,
-      .agnostic-note,
-      .engagement-section,
-      .exp-stack,
-      footer,
-      .toast {
+      #arquitetura,
+      #atuacao {
         display: none !important;
       }
-
-      .reveal { opacity: 1 !important; transform: none !important; }
-
       .container {
-        max-width: 100% !important;
-        margin: 0 !important;
-        padding: 0 !important;
+        width: 100% !important;
+        max-width: none !important;
       }
-
       .hero {
-        padding: 0 0 8pt !important;
-        border-bottom: 1.3pt solid #111111 !important;
-        margin-bottom: 9pt !important;
+        padding: 0 0 12px !important;
       }
-      .hero-grid { display: block !important; }
-
-      h1 {
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 15.5pt !important;
-        margin: 0 0 2pt !important;
-        background: none !important;
-        -webkit-text-fill-color: #000000 !important;
-        color: #000000 !important;
-        letter-spacing: 0 !important;
-      }
-
-      .headline {
-        font-size: 9.6pt !important;
-        font-weight: 700 !important;
-        color: #222222 !important;
-        margin: 0 0 4pt !important;
-        max-width: 100% !important;
-      }
-
-      .meta-row {
+      .hero-grid,
+      .skills-grid,
+      .edu-grid {
         display: block !important;
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 8.3pt !important;
-        color: #222222 !important;
-        margin: 0 !important;
       }
-      .meta-row span, .meta-row a {
-        display: inline !important;
-        color: #222222 !important;
+      .terminal-card,
+      .kpi-card,
+      .skill-card,
+      .exp-card,
+      .edu-card {
+        background: #ffffff !important;
+        border: 1px solid #d1d5db !important;
+        color: #111827 !important;
+        margin-bottom: 10px !important;
+        padding: 10px 12px !important;
+        break-inside: avoid;
+      }
+      .skill-card.dimmed {
+        opacity: 1 !important;
+      }
+      .terminal-head,
+      .terminal-foot,
+      .contact-strip,
+      .eyebrow,
+      .tag {
+        background: #f9fafb !important;
+        color: #111827 !important;
+        border-color: #d1d5db !important;
+      }
+      h1, h2, h3, .exp-company, .kpi-num, .kv-val {
+        color: #111827 !important;
+      }
+      .hero-role, .exp-role, .section-index, .kpi-tag, .edu-period, .skill-scope {
+        color: #1f2937 !important;
+      }
+      .hero-summary, .exp-summary, .exp-meta, .kpi-desc, .edu-card p, .kv-key {
+        color: #374151 !important;
+      }
+      .section {
+        padding: 14px 0 !important;
+        border-top: 1px solid #9ca3af !important;
+      }
+      a {
+        color: #111827 !important;
         text-decoration: none !important;
       }
-      .meta-row .sep { gap: 0 !important; }
-      .meta-row .sep::before {
-        content: " | ";
-        color: #444444;
-        font-weight: 400;
-      }
-
-      .summary-box {
-        background: none !important;
-        border: none !important;
-        border-radius: 0 !important;
-        box-shadow: none !important;
-        padding: 7pt 0 0 !important;
-        font-size: 8.9pt !important;
-        color: #111111 !important;
-      }
-      .summary-box p { margin: 0 0 4pt !important; }
-
-      section { margin: 0 0 9pt !important; }
-
-      .section-head {
-        display: block !important;
-        margin: 0 0 5pt !important;
-        padding: 0 0 2pt !important;
-        border-bottom: 0.8pt solid #333333 !important;
-      }
-
-      .section-title {
-        display: block !important;
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 9.7pt !important;
-        font-weight: 700 !important;
-        text-transform: uppercase !important;
-        letter-spacing: 0.03em !important;
-        color: #000000 !important;
-      }
-
-      .skills-grid, .edu-list, .exp-list {
-        display: block !important;
-        padding-left: 0 !important;
-      }
-      .exp-list::before, .exp-card::after { display: none !important; }
-
-      .skill-card, .exp-card, .edu-card {
-        display: block !important;
-        background: none !important;
-        border: none !important;
-        border-radius: 0 !important;
-        box-shadow: none !important;
-        padding: 0 !important;
-        margin: 0 0 5pt !important;
-        page-break-inside: avoid;
-        opacity: 1 !important;
-        transform: none !important;
-      }
-
-      .skill-card h3 {
-        display: inline !important;
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 8.9pt !important;
-        font-weight: 700 !important;
-        color: #000000 !important;
-        margin: 0 !important;
-      }
-      .skill-card h3::after { content: ": "; }
-      .skill-text-print {
-        display: inline !important;
-        font-size: 8.8pt !important;
-        color: #111111 !important;
-      }
-
-      .exp-header {
-        display: block !important;
-        margin: 0 0 2pt !important;
-      }
-      .exp-role-wrap { display: inline !important; }
-      .exp-role, .exp-company, .exp-date {
-        display: inline !important;
-        background: none !important;
-        border: none !important;
-        padding: 0 !important;
-        color: #000000 !important;
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 9.1pt !important;
-      }
-      .exp-company::before { content: " | "; font-weight: 400; }
-      .exp-date::before { content: " — "; font-weight: 400; }
-
-      .exp-bullets {
-        margin: 2pt 0 5pt !important;
-        padding-left: 14pt !important;
-        color: #111111 !important;
-        font-size: 8.8pt !important;
-      }
-      .exp-bullets li { margin-bottom: 2pt !important; }
-
-      .edu-card h3 {
-        display: inline !important;
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 8.9pt !important;
-        font-weight: 700 !important;
-        color: #000000 !important;
-        margin: 0 !important;
-      }
-      .edu-card h3::after { content: " — "; font-weight: 400; }
-      .edu-card p {
-        display: inline !important;
-        font-size: 8.8pt !important;
-        color: #111111 !important;
-        margin: 0 !important;
-      }
-      .edu-meta {
-        display: inline !important;
-        font-family: Arial, Calibri, sans-serif !important;
-        font-size: 8.4pt !important;
-        color: #222222 !important;
-      }
-      .edu-meta::before { content: " | "; }
-      .edu-meta a { color: #111111 !important; text-decoration: none !important; }
     }
   </style>
 </head>
-<body>
-
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-  <header class="topbar" role="banner">
-    <div class="topbar-inner">
-      <a class="brand" href="#top" aria-label="Voltar ao topo">
-        <span class="brand-mark" aria-hidden="true">GWS</span>
-        <span>Gabriel W. Soares</span>
+<body data-track="ot">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#topo" class="brand" aria-label="Gabriel W. Soares — Início">
+        <img
+          class="brand-logo-full"
+          src="./assets/logo-horizontal.png"
+          alt="Gabriel W. Soares — OT/IT &amp; Backend Architecture"
+          width="200"
+          height="50"
+          decoding="async"
+        />
+        <span class="brand-logo-compact">
+          <img
+            src="./assets/logo-mark.png"
+            alt=""
+            width="32"
+            height="32"
+            aria-hidden="true"
+            decoding="async"
+          />
+          <span>Gabriel W. Soares</span>
+        </span>
       </a>
 
-      <nav class="nav-links" aria-label="Seções do portfólio">
-        <a class="nav-link" href="#arquitetura">Arquitetura</a>
-        <a class="nav-link" href="#stack">Stack</a>
-        <a class="nav-link" href="#experiencia">Experiência</a>
-        <a class="nav-link" href="#atuacao">Atuação</a>
-        <a class="nav-link" href="#formacao">Formação</a>
+      <nav class="nav-links" aria-label="Seções principais">
+        <a href="#arquitetura">Arquitetura</a>
+        <a href="#stack">Stack</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#formacao">Formação</a>
       </nav>
 
-      <div class="controls">
-        <div class="track-switch" role="tablist" aria-label="Alternar trilha de atuação">
-          <button type="button" class="track-btn active" id="btn-ot" role="tab" aria-selected="true" onclick="setTrack('ot')">OT/IT &amp; Automação</button>
-          <button type="button" class="track-btn" id="btn-backend" role="tab" aria-selected="false" onclick="setTrack('backend')">Backend &amp; APIs</button>
+      <div class="nav-controls">
+        <div class="track-switcher" role="group" aria-label="Selecionar trilha de atuação">
+          <button type="button" class="track-btn active" data-set-track="ot">OT/IT &amp; Automação</button>
+          <button type="button" class="track-btn" data-set-track="backend">Backend &amp; APIs</button>
         </div>
-
-        <button type="button" class="btn-icon" id="btn-theme" onclick="toggleTheme()" aria-label="Alternar tema claro e escuro" title="Alternar tema Claro / Escuro">
-          <svg id="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        </button>
-
-        <button type="button" class="btn-print" onclick="exportATS()" title="Gera versão branca em 1 coluna pronta para salvar como PDF ATS">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          CV ATS (PDF)
-        </button>
+        <button type="button" class="btn btn-primary" id="btnPrintPdf">CV ATS (PDF)</button>
       </div>
     </div>
   </header>
 
-  <main class="container" id="top">
-    <!-- HERO -->
-    <section class="hero" aria-label="Apresentação">
-      <div class="hero-grid">
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
         <div>
-          <div class="status-pill"><span class="status-dot" aria-hidden="true"></span>Remoto (Brasil) · Base/Viagens SP · Projetos, Sprints &amp; Alocação PJ/CLT</div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Remoto (Brasil) · Base/Viagens SP · Projetos, Sprints &amp; Alocação PJ/CLT</span>
+          </div>
           <h1>Gabriel Weverton Soares</h1>
-          <p class="headline" id="hero-headline"></p>
+          <p class="hero-role" id="heroRole">
+            Arquiteto de Soluções OT/IT (ISA-95) · Automação Industrial (CLP/SCADA) · Redes Multiprotocolo · Segurança OT (ISA/IEC 62443)
+          </p>
+          <p class="hero-summary" id="heroSummary">
+            15 anos conectando plantas industriais de alta criticidade à engenharia de software moderna. Atuação agnóstica de fabricante do chão de fábrica à arquitetura backend, unindo 6 ecossistemas de CLP, 14 protocolos industriais, APIs REST e boas práticas de segmentação OT/IT, LGPD e modularização criptográfica (PQC).
+          </p>
 
-          <!-- Meta row: visible on web AND clean 1-line contact bar in ATS Print -->
-          <div class="meta-row">
+          <div class="contact-strip">
             <span>Cuiabá – MT</span>
-            <span class="sep"><a href="tel:+5565999596607">(65) 9 9959-6607</a></span>
-            <span class="sep"><a href="mailto:gabriel.weverton.soares@gmail.com">gabriel.weverton.soares@gmail.com</a></span>
-            <span class="sep"><a href="https://gabrielwsoares.vercel.app" target="_blank" rel="noopener">gabrielwsoares.vercel.app</a></span>
-            <span class="sep"><a href="https://www.linkedin.com/in/gabriel-weverton-soares" target="_blank" rel="noopener">linkedin.com/in/gabriel-weverton-soares</a></span>
-            <span class="sep"><a href="https://github.com/Open0Bit" target="_blank" rel="noopener">github.com/Open0Bit</a></span>
-            <span class="sep"><a href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">lattes.cnpq.br/0942074238596380</a></span>
-            <span class="sep"><a href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID 0009-0002-1843-917X</a></span>
+            <a href="tel:+5565999596607">(65) 9 9959-6607</a>
+            <a href="mailto:gabriel.weverton.soares@gmail.com">gabriel.weverton.soares@gmail.com</a>
+            <a href="https://gabrielwsoares.vercel.app">gabrielwsoares.vercel.app</a>
+            <a href="https://www.linkedin.com/in/gabriel-weverton-soares" target="_blank" rel="noopener">linkedin.com/in/gabriel-weverton-soares</a>
+            <a href="https://github.com/Open0Bit" target="_blank" rel="noopener">github.com/Open0Bit</a>
+            <a href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">lattes.cnpq.br/0942074238596380</a>
+            <a href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID 0009-0002-1843-917X</a>
           </div>
 
-          <div class="quick-actions">
-            <a class="action-link primary-cta" href="https://www.linkedin.com/in/gabriel-weverton-soares" target="_blank" rel="noopener">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-              LinkedIn
-            </a>
-            <a class="action-link" href="https://github.com/Open0Bit" target="_blank" rel="noopener">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              GitHub
-            </a>
-            <a class="action-link lattes-cta" href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              Currículo Lattes
-            </a>
-            <a class="action-link" href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">
-              ORCID
-            </a>
-            <a class="action-link" href="https://wa.me/5565999596607?text=Ol%C3%A1%20Gabriel%2C%20vi%20seu%20portf%C3%B3lio%20em%20gabrielwsoares.vercel.app" target="_blank" rel="noopener">
-              WhatsApp
-            </a>
-            <button type="button" class="action-link" onclick="copyEmail()">Copiar E-mail</button>
-            <button type="button" class="action-link" onclick="copyTrackUrl()">Compartilhar Trilha</button>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/gabriel-weverton-soares" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/Open0Bit" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">Currículo Lattes</a>
+            <a class="btn" href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID</a>
+            <a class="btn" href="https://wa.me/5565999596607" target="_blank" rel="noopener">WhatsApp</a>
+            <button type="button" class="btn" id="btnCopyEmail">Copiar E-mail</button>
+            <button type="button" class="btn" id="btnShareTrack">Compartilhar Trilha</button>
           </div>
-
-          <div class="summary-box" id="hero-summary"></div>
         </div>
 
-        <!-- Engineering Runtime Spec Card -->
-        <aside class="spec-card spotlight-card" aria-label="Resumo técnico estruturado">
-          <div class="spec-header">
-            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span>gws://architecture.profile</span>
+        <aside class="terminal-card" aria-label="Resumo técnico do perfil">
+          <div class="terminal-head">
+            <span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="terminal-title">
+              <img class="terminal-brand-icon" src="./assets/logo-mark.png" alt="" width="18" height="18" aria-hidden="true" />
+              <span>gws://architecture.profile</span>
+            </span>
           </div>
-          <div class="spec-body">
-            <div class="spec-row">
-              <span class="spec-key">track.active</span>
-              <span class="spec-val emerald" id="spec-track">OT/IT &amp; Automação</span>
+          <div class="terminal-body">
+            <div class="kv-row">
+              <span class="kv-key">track.active</span>
+              <span class="kv-val accent" id="profileTrack">OT/IT &amp; Automação</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">career.audited</span>
-              <span class="spec-val">15 anos (2010–2026)</span>
+            <div class="kv-row">
+              <span class="kv-key">career.audited</span>
+              <span class="kv-val">15 anos (2010–2026)</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">plc.ecosystems</span>
-              <span class="spec-val accent">6 fabricantes · IEC 61131-3</span>
+            <div class="kv-row">
+              <span class="kv-key">plc.ecosystems</span>
+              <span class="kv-val">6 fabricantes · IEC 61131-3</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">ot.protocols</span>
-              <span class="spec-val accent">14 padrões · IEC 61784</span>
+            <div class="kv-row">
+              <span class="kv-key">ot.protocols</span>
+              <span class="kv-val">14 padrões · IEC 61784</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">backend.core</span>
-              <span class="spec-val">TS · Python · PostgreSQL</span>
+            <div class="kv-row">
+              <span class="kv-key">backend.core</span>
+              <span class="kv-val">TS · Python · PostgreSQL</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">security.ot_it</span>
-              <span class="spec-val">ISA/IEC 62443 · LGPD · PQC</span>
+            <div class="kv-row">
+              <span class="kv-key">security.ot_it</span>
+              <span class="kv-val">ISA/IEC 62443 · LGPD · PQC</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">education</span>
-              <span class="spec-val">UFMT (CR 7,98) + 4× SISTEC</span>
+            <div class="kv-row">
+              <span class="kv-key">education</span>
+              <span class="kv-val">UFMT (Em andamento) + 4× SISTEC</span>
             </div>
-            <div class="spec-row">
-              <span class="spec-key">languages</span>
-              <span class="spec-val">PT · ES (Fluente) · EN (Téc.)</span>
+            <div class="kv-row">
+              <span class="kv-key">languages</span>
+              <span class="kv-val">PT · ES (Fluente) · EN (Téc.)</span>
             </div>
           </div>
-          <div class="spec-footer">
-            <a class="cred-badge" href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">Lattes 0942074238596380 ↗</a>
-            <a class="cred-badge" href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID 0009-0002-1843-917X ↗</a>
+          <div class="terminal-foot">
+            <a href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">Lattes 0942074238596380 ↗</a>
+            <a href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID 0009-0002-1843-917X ↗</a>
           </div>
         </aside>
       </div>
-    </section>
 
-    <!-- KPIs -->
-    <section class="kpi-grid reveal" aria-label="Indicadores de carreira">
-      <div class="kpi-card spotlight-card">
-        <div class="kpi-kicker">Trajetória Auditada</div>
-        <div class="kpi-value">15 Anos</div>
-        <div class="kpi-label">Carreira sólida comprovada (2010–2026) em plantas críticas e engenharia de software</div>
-      </div>
-      <div class="kpi-card spotlight-card">
-        <div class="kpi-kicker">Agnóstico · IEC 61131-3</div>
-        <div class="kpi-value">6 Ecossistemas</div>
-        <div class="kpi-label">CLPs (5 linguagens): Siemens, Rockwell, Schneider, Mitsubishi, Omron e ABB</div>
-      </div>
-      <div class="kpi-card spotlight-card">
-        <div class="kpi-kicker">Conectividade · IEC 61784</div>
-        <div class="kpi-value">14 Protocolos</div>
-        <div class="kpi-label">Redes OT/IT: PROFINET, PROFIBUS, EtherNet/IP, Modbus, OPC-UA, MQTT e energia</div>
-      </div>
-      <div class="kpi-card spotlight-card">
-        <div class="kpi-kicker">Base Formal MEC &amp; UFMT</div>
-        <div class="kpi-value">4 Diplomas + UFMT</div>
-        <div class="kpi-label">4 habilitações MEC/SISTEC (5.760h) + Eng. Software UFMT (50% · CR 7,98 · 870h SEI)</div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE OT/IT ARCHITECTURE EXPLORER (PURDUE / ISA-95) -->
-    <section class="arch-section reveal" id="arquitetura" aria-labelledby="sec-arch">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-num">01</span>
-          <h2 class="section-title" id="sec-arch">Mapa Interativo de Convergência OT/IT (ISA-95 / Purdue)</h2>
+      <!-- KPIs -->
+      <div class="container kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-tag">Trajetória Auditada</div>
+          <div class="kpi-num">15 Anos</div>
+          <p class="kpi-desc">Carreira sólida comprovada (2010–2026) em plantas críticas e engenharia de software</p>
         </div>
-        <span class="section-tag">Clique nas camadas para inspecionar</span>
-      </div>
-      <div class="arch-wrapper">
-        <div class="arch-layers" id="arch-layers" role="tablist" aria-label="Camadas da Arquitetura OT/IT"></div>
-        <div class="arch-detail spotlight-card" id="arch-detail" role="tabpanel"></div>
+        <div class="kpi-card">
+          <div class="kpi-tag">Agnóstico · IEC 61131-3</div>
+          <div class="kpi-num">6 Ecossistemas</div>
+          <p class="kpi-desc">CLPs (5 linguagens): Siemens, Rockwell, Schneider, Mitsubishi, Omron e ABB</p>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-tag">Conectividade · IEC 61784</div>
+          <div class="kpi-num">14 Protocolos</div>
+          <p class="kpi-desc">Redes OT/IT: PROFINET, PROFIBUS, EtherNet/IP, Modbus, OPC-UA, MQTT e energia</p>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-tag">Base Formal MEC &amp; UFMT</div>
+          <div class="kpi-num">4 Diplomas + UFMT</div>
+          <p class="kpi-desc">4 habilitações MEC/SISTEC (5.760h) + Graduando em Eng. de Software (UFMT)</p>
+        </div>
       </div>
     </section>
 
-    <!-- COMPETÊNCIAS COM FILTRO DINÂMICO -->
-    <section class="reveal" id="stack" aria-labelledby="sec-skills">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-num">02</span>
-          <h2 class="section-title" id="sec-skills">Competências Técnicas &amp; Normas</h2>
-        </div>
-        <span class="section-tag" id="skills-tag">Trilha OT/IT</span>
-      </div>
-
-      <div class="skills-toolbar">
-        <div class="search-wrap">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input type="search" id="skill-filter" class="skill-search" placeholder="Filtrar stack, protocolo ou norma (ex.: PROFINET, PostgreSQL, IEC 62443)..." oninput="filterSkills(this.value)" aria-label="Filtrar competências técnicas" />
-        </div>
-        <span class="search-count" id="search-count">Exibindo todas as competências</span>
-      </div>
-
-      <div class="skills-grid" id="skills-grid"></div>
-      <div class="agnostic-note" id="agnostic-note"></div>
-    </section>
-
-    <!-- EXPERIÊNCIA -->
-    <section class="reveal" id="experiencia" aria-labelledby="sec-exp">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-num">03</span>
-          <h2 class="section-title" id="sec-exp">Experiência Profissional</h2>
-        </div>
-        <span class="section-tag" id="exp-tag">Cronologia Auditada</span>
-      </div>
-      <div class="exp-list" id="exp-list"></div>
-    </section>
-
-    <!-- FORMATOS DE ATUAÇÃO (WEB ONLY) -->
-    <section class="engagement-section reveal" id="atuacao" aria-labelledby="sec-engage">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-num">04</span>
-          <h2 class="section-title" id="sec-engage">Formatos de Atuação</h2>
-        </div>
-        <span class="section-tag">B2B · PJ · CLT</span>
-      </div>
-      <div class="engage-grid">
-        <div class="engage-card spotlight-card">
+    <!-- 01 Interactive ISA-95 / Purdue Map -->
+    <section class="section" id="arquitetura">
+      <div class="container">
+        <div class="section-head">
           <div>
-            <span class="engage-badge">Sprints &amp; Diagnósticos (5–15 dias)</span>
-            <h3>Entregas Ágeis de Backend, APIs &amp; Diagnóstico Industrial</h3>
-            <p>Foco em destravar gargalos operacionais, integrações críticas e visibilidade de dados sem interromper a operação.</p>
-            <ul>
-              <li>APIs REST (TypeScript / Python), webhooks, n8n e PostgreSQL (RLS)</li>
-              <li>Coletores de telemetria industrial (OPC-UA, MQTT, Modbus) e painéis operacionais</li>
-              <li>Diagnóstico técnico de redes OT, malhas CLP/SCADA e plano de ação documentado</li>
-            </ul>
+            <div class="section-index">01</div>
+            <h2>Mapa Interativo de Convergência OT/IT (ISA-95 / Purdue)</h2>
           </div>
-          <a class="engage-cta" href="https://wa.me/5565999596607?text=Ol%C3%A1%20Gabriel%2C%20tenho%20interesse%20em%20um%20Sprint%20ou%20Diagn%C3%B3stico%20T%C3%A9cnico%20(via%20gabrielwsoares.vercel.app)" target="_blank" rel="noopener">Discutir escopo de sprint →</a>
+          <span class="section-meta">Clique nas camadas para inspecionar</span>
         </div>
 
-        <div class="engage-card spotlight-card">
+        <div class="purdue-grid">
+          <div class="layer-stack" id="purdueLayers" role="tablist" aria-label="Camadas ISA-95 e Purdue"></div>
+          <article class="layer-detail" id="purdueDetail" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Skills -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head">
           <div>
-            <span class="engage-badge">Projetos Estruturados &amp; Alocação</span>
-            <h3>Arquitetura OT/IT (ISA-95), Integração &amp; Engenharia Sênior</h3>
-            <p>Atuação contínua em projetos de alta complexidade, pré-vendas técnico (Solutions Engineering) ou alocação PJ/CLT.</p>
-            <ul>
-              <li>Convergência chão de fábrica ↔ sistemas corporativos multi-fabricante</li>
-              <li>Boas práticas de segmentação OT/IT (Modelo de Purdue / ISA/IEC 62443)</li>
-              <li>Adequação prática à LGPD e modularização criptográfica (cripto-agilidade / PQC)</li>
-            </ul>
+            <div class="section-index">02</div>
+            <h2>Competências Técnicas &amp; Normas</h2>
           </div>
-          <a class="engage-cta" href="https://wa.me/5565999596607?text=Ol%C3%A1%20Gabriel%2C%20gostaria%20de%20conversar%20sobre%20um%20Projeto%20OT%2FIT%20ou%20Aloca%C3%A7%C3%A3o%20S%C3%AAnior%20(via%20gabrielwsoares.vercel.app)" target="_blank" rel="noopener">Alinhar projeto ou posição →</a>
+          <span class="section-meta" id="skillsMeta">Trilha OT/IT · Exibindo todas as competências</span>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar competências">
+          <button type="button" class="filter-chip active" data-filter="all">Todas as competências</button>
+          <button type="button" class="filter-chip" data-filter="ot">OT/IT &amp; Automação</button>
+          <button type="button" class="filter-chip" data-filter="backend">Backend, APIs &amp; Dados</button>
+          <button type="button" class="filter-chip" data-filter="security">Segurança &amp; Normas</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 03 Experience -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-index">03</div>
+            <h2>Experiência Profissional</h2>
+          </div>
+          <span class="section-meta">Cronologia Auditada (2010–2026)</span>
+        </div>
+
+        <div class="timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <!-- 04 Engagement Formats -->
+    <section class="section" id="atuacao">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-index">04</div>
+            <h2>Formatos de Atuação</h2>
+          </div>
+          <span class="section-meta">B2B · PJ · CLT</span>
+        </div>
+
+        <div class="engagement-grid">
+          <article class="engagement-card">
+            <div>
+              <div class="kpi-tag">Sprints &amp; Diagnósticos (5–15 dias)</div>
+              <h3>Entregas Ágeis de Backend, APIs &amp; Diagnóstico Industrial</h3>
+              <p>Foco em destravar gargalos operacionais, integrações críticas e visibilidade de dados sem interromper a operação.</p>
+              <ul>
+                <li>APIs REST (TypeScript / Python), webhooks, n8n e PostgreSQL (RLS)</li>
+                <li>Coletores de telemetria industrial (OPC-UA, MQTT, Modbus) e painéis operacionais</li>
+                <li>Diagnóstico técnico de redes OT, malhas CLP/SCADA e plano de ação documentado</li>
+              </ul>
+            </div>
+            <a class="action-link" href="https://wa.me/5565999596607?text=Ol%C3%A1%20Gabriel%2C%20gostaria%20de%20discutir%20o%20escopo%20de%20um%20sprint%20ou%20diagn%C3%B3stico." target="_blank" rel="noopener">Discutir escopo de sprint →</a>
+          </article>
+
+          <article class="engagement-card">
+            <div>
+              <div class="kpi-tag">Projetos Estruturados &amp; Alocação</div>
+              <h3>Arquitetura OT/IT (ISA-95), Integração &amp; Engenharia Sênior</h3>
+              <p>Atuação contínua em projetos de alta complexidade, pré-vendas técnico (Solutions Engineering) ou alocação PJ/CLT.</p>
+              <ul>
+                <li>Convergência chão de fábrica ↔ sistemas corporativos multi-fabricante</li>
+                <li>Boas práticas de segmentação OT/IT (Modelo de Purdue / ISA/IEC 62443)</li>
+                <li>Adequação prática à LGPD e modularização criptográfica (cripto-agilidade / PQC)</li>
+              </ul>
+            </div>
+            <a class="action-link" href="mailto:gabriel.weverton.soares@gmail.com?subject=Alinhamento%20de%20projeto%20ou%20posi%C3%A7%C3%A3o%20OT%2FIT%20%2F%20Backend">Alinhar projeto ou posição →</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- FORMAÇÃO & CREDENCIAIS -->
-    <section class="reveal" id="formacao" aria-labelledby="sec-edu">
-      <div class="section-head">
-        <div class="section-title-group">
-          <span class="section-num">05</span>
-          <h2 class="section-title" id="sec-edu">Formação, Pesquisa &amp; Credenciais</h2>
-        </div>
-        <span class="section-tag">Base Formal MEC &amp; UFMT</span>
-      </div>
-      <div class="edu-list">
-        <div class="edu-card spotlight-card">
-          <h3>Bacharelado em Engenharia de Software — UFMT</h3>
-          <p>Universidade Federal de Mato Grosso · 50% concluído (1.600h/3.200h · CR 7,98). Atuação comprovada de 870h em Pesquisa e Extensão (Declarações SEI): Pesquisa <em>"Moodle do Futuro"</em> (720h, 2025–2026) e Extensão <em>"Universidade em Ação"</em> (150h, 2025–2026).</p>
-          <div class="edu-meta"><span>Jun/2025 – Jun/2029 (Em andamento)</span></div>
-        </div>
-
-        <div class="edu-card spotlight-card">
-          <h3>4 Habilitações Técnicas Oficiais (MEC/SISTEC) — CENT</h3>
-          <p>Centro de Ensino Nível Técnico: Técnico em Eletrotécnica, Técnico em Eletromecânica, Técnico em Eletrônica e Técnico em Informática (1.440h cada — certificação por competência).</p>
-          <div class="edu-meta"><span>Concluídos em Set/2026 · 5.760h acumuladas</span></div>
-        </div>
-
-        <div class="edu-card full-span spotlight-card">
-          <h3>Inovação, Certificações, Idiomas &amp; Registros Científicos</h3>
-          <p>Projeto S.I.O.E.I. submetido ao Programa Centelha MT · Certificação NR-10 &amp; CNH AB · Idiomas: Português (nativo), Espanhol (profissional/fluente), Inglês (leitura técnica de documentação, CLPs e APIs) · Reconhecimentos: Premiação Nacional na Olimpíada do Conhecimento (SENAI) e Olimpíada Brasileira de Matemática (OBM).</p>
-          <div class="edu-meta">
-            <a href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">Currículo Lattes: lattes.cnpq.br/0942074238596380</a>
-            <a href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID: 0009-0002-1843-917X</a>
+    <!-- 05 Education & Credentials -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-index">05</div>
+            <h2>Formação, Pesquisa &amp; Credenciais</h2>
           </div>
+          <span class="section-meta">Base Formal MEC &amp; UFMT</span>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-head">
+              <h3>Bacharelado em Engenharia de Software — UFMT</h3>
+              <span class="edu-period">Jun/2025 – Jun/2029 (Em andamento)</span>
+            </div>
+            <p>
+              Graduando em Engenharia de Software pela Universidade Federal de Mato Grosso. Atuação comprovada de 870h em Pesquisa e Extensão (Declarações SEI): Pesquisa <em>"Moodle do Futuro"</em> (720h, 2025–2026) e Extensão <em>"Universidade em Ação"</em> (150h, 2025–2026).
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-head">
+              <h3>4 Habilitações Técnicas Oficiais (MEC/SISTEC) — CENT</h3>
+              <span class="edu-period">Concluídos em Set/2026 · 5.760h acumuladas</span>
+            </div>
+            <p>
+              Centro de Ensino Nível Técnico: Técnico em Eletrotécnica, Técnico em Eletromecânica, Técnico em Eletrônica e Técnico em Informática (1.440h cada — certificação por competência).
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-head">
+              <h3>Inovação, Certificações, Idiomas &amp; Registros Científicos</h3>
+            </div>
+            <p>
+              Projeto S.I.O.E.I. submetido ao Programa Centelha MT · Certificação NR-10 &amp; CNH AB · Idiomas: Português (nativo), Espanhol (profissional/fluente), Inglês (leitura técnica de documentação, CLPs e APIs) · Reconhecimentos: Premiação Nacional na Olimpíada do Conhecimento (SENAI) e Olimpíada Brasileira de Matemática (OBM).
+            </p>
+            <div class="edu-links">
+              <a href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">Currículo Lattes: lattes.cnpq.br/0942074238596380</a>
+              <a href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID: 0009-0002-1843-917X</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
+  </main>
 
-    <footer>
-      <div>© 2026 Gabriel Weverton Soares · gabrielwsoares.vercel.app · Base auditada (OT/IT &amp; Backend)</div>
+  <footer>
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img src="./assets/logo-mark.png" alt="" width="24" height="24" aria-hidden="true" loading="lazy" />
+        <span>© 2026 Gabriel Weverton Soares · gabrielwsoares.vercel.app · Base auditada (OT/IT &amp; Backend)</span>
+      </div>
       <div class="footer-links">
         <a href="https://www.linkedin.com/in/gabriel-weverton-soares" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/Open0Bit" target="_blank" rel="noopener">GitHub</a>
         <a href="http://lattes.cnpq.br/0942074238596380" target="_blank" rel="noopener">Lattes</a>
         <a href="https://orcid.org/0009-0002-1843-917X" target="_blank" rel="noopener">ORCID</a>
       </div>
-    </footer>
-  </main>
+    </div>
+  </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    const ARCHITECTURE_LAYERS = [
-      {
-        id: "l4",
-        level: "NÍVEL 4 · IT",
-        title: "Engenharia Backend, APIs & Dados Corporativos",
-        sub: "TypeScript · Python · PostgreSQL (RLS) · n8n · LGPD · PQC",
-        badge: "ISA-95 Nível 4 · Sistemas Corporativos",
-        desc: "Arquitetura de serviços confiáveis, APIs REST documentadas (OpenAPI/Swagger), pipelines de ingestão e portais operacionais B2B com governança de SLA, controle de acesso em nível de linha (PostgreSQL RLS/RBAC), conformidade prática à LGPD e modularização criptográfica orientada à prontidão pós-quântica (PQC).",
-        evidence: "Alta Tecnologias (2026–Atual) · GWS Sistemas (2021–Atual) · Pesquisa UFMT & Projeto S.I.O.E.I. (Centelha MT)",
-        tags: ["TypeScript", "Node.js", "Python", "Java", "C# / .NET", "PostgreSQL (RLS)", "APIs REST / OpenAPI", "Webhooks", "n8n", "Testes Automatizados", "LGPD", "Cripto-agilidade (PQC)"]
-      },
-      {
-        id: "l35",
-        level: "NÍVEL 3.5 · DMZ",
-        title: "Convergência OT/IT, Telemetria & Segmentação",
-        sub: "OPC-UA · MQTT · Modelo de Purdue · ISA/IEC 62443",
-        badge: "Fronteira Segura OT ↔ IT",
-        desc: "Ponte estruturada entre chão de fábrica e sistemas corporativos sem expor controladores industriais diretamente à rede corporativa. Projeto de coletores de telemetria, mensageria desacoplada, inventário de ativos, segmentação baseada no Modelo de Purdue e aplicação prática dos fundamentos ISA/IEC 62443.",
-        evidence: "GWS Sistemas (Integração OT/IT) · Ambev S.A. (Governança de alterações em ativos OT)",
-        tags: ["ISA-95 / Purdue", "ISA/IEC 62443 (Fundamentos)", "Segmentação OT/IT", "OPC-UA", "MQTT", "Modbus TCP", "Coletores de Telemetria", "Rastreabilidade", "Segregação de Acessos"]
-      },
-      {
-        id: "l2",
-        level: "NÍVEL 2 · SCADA",
-        title: "Supervisão, IHMs, Energia & Confiabilidade (COI)",
-        sub: "SCADA · IHM · IEC 61850 · DNP3 · MTBF / MTTR",
-        badge: "Operação Contínua 24/7 & Subestações",
-        desc: "Operação, comissionamento e diagnóstico em sistemas supervisórios SCADA, telas de IHM, Centros de Operações Integradas (COI) e redes de energia/subestações. Forte atuação em análise de causa raiz (RCA), paradas programadas e otimização de disponibilidade operacional (MTBF/MTTR).",
-        evidence: "Ambev Cervejaria Cuiabá (6a 9m) · Usina Jaciara (Cogeração & COI) · Hazop Engenharia",
-        tags: ["IHM & SCADA", "IEC 61850", "IEC 60870-5-104", "DNP3", "COI / Telemetria", "Qualidade de Energia", "Subestações", "RCA · MTBF/MTTR"]
-      },
-      {
-        id: "l01",
-        level: "NÍVEIS 0–1 · OT",
-        title: "Chão de Fábrica, CLPs Multi-fabricante & Campo",
-        sub: "6 Ecossistemas IEC 61131-3 · Redes IEC 61784 · Baixa/Média Tensão",
-        badge: "Domínio Agnóstico de Fabricante",
-        desc: "Programação nas 5 linguagens da IEC 61131-3 (LD, FBD, ST, SFC, IL), malhas de controle, painéis de força/comando, inversores de frequência e diagnóstico avançado de redes multiprotocolo em plantas contínuas de grande porte — da viabilidade técnica e projetos AutoCAD até a documentação As Built.",
-        evidence: "Ambev · Eletriforça · Hazop Engenharia · MDA Projetos · Copen · Plantas ADM, Bunge, Cargill, Petrópolis e Louis Dreyfus",
-        tags: ["Siemens TIA Portal", "Rockwell Studio 5000", "Schneider EcoStruxure", "Mitsubishi GX Works", "Omron Sysmac", "ABB Automation Builder", "PROFINET", "PROFIBUS-DP/PA", "EtherNet/IP", "DeviceNet", "Modbus RTU", "HART · AS-i · CANopen · BACnet", "NR-10 / NR-12 / NBR 5410"]
-      }
-    ];
+    const BASE_URL = "https://gabrielwsoares.vercel.app";
 
-    const DATA = {
+    const TRACK_DATA = {
       ot: {
-        shortLabel: "OT/IT & Automação",
-        tag: "Trilha OT/IT & Automação",
-        expTag: "Plantas Críticas & Integração OT/IT",
-        headline: "Arquiteto de Soluções OT/IT (ISA-95) | Automação Industrial (CLP/SCADA · IEC 61131-3) & Redes Multiprotocolo (IEC 61784) | Fundamentos de Segurança OT (ISA/IEC 62443)",
-        summary: [
-          "15 anos de carreira sólida comprovada conectando plantas industriais de alta criticidade à engenharia de software moderna. Experiência consolidada em operação contínua, comissionamento, gestão de crises e projetos complexos — da viabilidade técnica e análise de custo-benefício até a documentação As Built — em empresas como Ambev (6 anos e 9 meses), Usina Jaciara, Hazop Engenharia e projetos para ADM, Bunge, Cargill, Grupo Petrópolis e Louis Dreyfus.",
-          "Domínio estrutural e agnóstico de fabricante em 6 ecossistemas de CLP (IEC 61131-3), malhas de controle, elétrica de baixa/média tensão e 14 protocolos industriais (IEC 61784). Aplica boas práticas de segurança OT (segmentação OT/IT, Modelo de Purdue / ISA-95 e diretrizes ISA/IEC 62443), adequação prática à LGPD e modularização criptográfica orientada à prontidão pós-quântica (PQC) em projetos sensíveis."
-        ],
-        agnosticNote: "<strong>Postura Multi-fabricante &amp; Calibração Técnica:</strong> Atuação agnóstica de fornecedor com foco em estabilidade operacional, rastreabilidade e redução de paradas (MTBF/MTTR). Na frente de segurança, aplica segmentação OT/IT, governança de alterações em campo, diretrizes ISA/IEC 62443, LGPD e modularização criptográfica (PQC) integradas à arquitetura de sistemas.",
-        skills: [
-          {
-            title: "Automação Industrial, Malhas & CLPs (IEC 61131-3)",
-            chips: ["LD / Ladder", "FBD", "ST", "SFC", "IL", "Siemens TIA Portal", "Rockwell RSLogix / Studio 5000", "Schneider EcoStruxure", "Mitsubishi GX Works", "Omron Sysmac / CX-Programmer", "ABB Automation Builder", "IHM & SCADA"],
-            highlight: [0, 5, 6, 11]
-          },
-          {
-            title: "Redes Industriais & 14 Protocolos (IEC 61784)",
-            chips: ["PROFINET", "PROFIBUS-DP/PA", "EtherNet/IP", "DeviceNet", "Modbus RTU/TCP", "OPC-UA", "MQTT", "HART", "AS-i", "CANopen", "BACnet", "DNP3", "IEC 61850", "IEC 60870-5-104"],
-            highlight: [0, 2, 4, 5, 6, 12]
-          },
-          {
-            title: "Engenharia de Software, Integrações OT/IT & Dados",
-            chips: ["TypeScript", "Node.js", "Python", "Java", "C# / .NET", "C", "PostgreSQL (RLS)", "APIs REST / OpenAPI", "Webhooks", "n8n", "Telemetria Industrial", "Testes Automatizados", "Git"],
-            highlight: [0, 2, 6, 7, 10]
-          },
-          {
-            title: "Boas Práticas de Segurança OT/IT, Elétrica & Normas",
-            chips: ["ISA-95 / Modelo de Purdue", "ISA/IEC 62443 (Fundamentos)", "Segmentação OT/IT", "LGPD", "Modularização Criptográfica (PQC)", "AutoCAD / As Built", "Baixa & Média Tensão", "Subestações", "NR-10", "NR-12", "NBR 5410", "NBR 14039"],
-            highlight: [0, 1, 2, 3, 4]
-          }
-        ],
-        experiences: [
-          {
-            current: true,
-            role: "Líder Técnico em Arquitetura de Sistemas, Backend e Automação",
-            company: "Alta Tecnologias",
-            date: "Jan/2026 – Atual · Remoto",
-            bullets: [
-              "Lidera a arquitetura técnica e a entrega ponta a ponta de portais operacionais, painéis de indicadores e automação de processos B2B sob governança de SLA.",
-              "Desenvolve integrações via APIs REST (OpenAPI/Swagger), webhooks e orquestração de fluxos (n8n) com modelagem PostgreSQL (RLS/RBAC), testes automatizados, adequação prática à LGPD e modularização criptográfica visando cripto-agilidade (PQC).",
-              "Conduz pré-vendas técnico, levantamento de requisitos, definição de arquitetura-alvo, documentação técnica e capacitação de equipes clientes."
-            ],
-            stack: "TypeScript · Node.js · Python · PostgreSQL (RLS) · APIs REST · Webhooks · n8n · LGPD · Cripto-agilidade (PQC)"
-          },
-          {
-            current: true,
-            role: "Arquiteto de Software Backend, APIs e Engenharia de Dados (OT/IT)",
-            company: "GWS Sistemas (Consultoria Independente)",
-            date: "Abr/2021 – Atual · Remoto",
-            bullets: [
-              "Projeta sistemas distribuídos, pipelines de dados, coletores de telemetria e APIs em Python, TypeScript, Java e C#/.NET conectando operações industriais a software corporativo.",
-              "Arquitetura de coletores e mensageria OT/IT (OPC-UA, MQTT, Modbus TCP/RTU) priorizando rastreabilidade, segregação de acessos, conformidade LGPD, validação automatizada e encapsulamento modular de criptografia (prontidão PQC).",
-              "Liderança técnica de pesquisa aplicada em engenharia de dados e motor de decisão automatizado (projeto S.I.O.E.I. — submetido ao Programa Centelha MT)."
-            ],
-            stack: "Python · TypeScript · Java · C#/.NET · PostgreSQL · OPC-UA · MQTT · Modbus · Pipelines de Dados · LGPD"
-          },
-          {
-            role: "Técnico em Automação Industrial, Redes OT e Confiabilidade",
-            company: "Ambev S.A. — Cervejaria Cuiabá",
-            date: "Mar/2017 – Dez/2023 · 6 anos e 9 meses",
-            bullets: [
-              "Sustentação 24/7 de linhas industriais contínuas de alta criticidade (baixa e média tensão), executando troubleshooting avançado em painéis, inversores de frequência, sensores, atuadores, malhas de controle, CLPs e IHMs.",
-              "Diagnóstico e estabilização de redes industriais multiprotocolo em chão de fábrica: PROFINET, PROFIBUS-DP/PA, EtherNet/IP, DeviceNet, Modbus (RTU/TCP), AS-i e HART.",
-              "Controle rigoroso de alterações em ativos OT (CLPs, IHMs e estações remotas) preservando integridade operacional e fundamentos de segurança industrial (Modelo de Purdue / IEC 62443), além de paradas programadas, RCA e melhoria de MTBF/MTTR sob NR-10 e NR-12."
-            ],
-            stack: "CLP · IHM · SCADA · PROFINET · PROFIBUS · EtherNet/IP · DeviceNet · Modbus · HART · AS-i · MTBF/MTTR · NR-10/NR-12"
-          },
-          {
-            role: "Especialista em Automação Industrial, CLPs Multi-fabricante e Redes OT",
-            company: "Eletriforça — Eletroeletrônica e Automação",
-            date: "Mar/2014 – Fev/2018 · 4 anos",
-            bullets: [
-              "Programação, migração e comissionamento de CLPs nas 5 linguagens (IEC 61131-3), IHMs e SCADA nos ecossistemas Siemens (TIA Portal), Rockwell (RSLogix/Studio 5000), Schneider (EcoStruxure), Mitsubishi (GX Works), Omron (Sysmac/CX-Programmer) e ABB (Automation Builder).",
-              "Infraestrutura, configuração e diagnóstico de redes multiprotocolo (PROFINET, PROFIBUS, EtherNet/IP, Modbus RTU/TCP, CANopen, OPC-UA e MQTT) focados em estabilidade de linha e redução de paradas.",
-              "Montagem de painéis elétricos/automação, reparo eletroeletrônico e ensaios com multímetro, megômetro e osciloscópio sob NR-10."
-            ],
-            stack: "IEC 61131-3 · Siemens TIA Portal · Rockwell Studio 5000 · Schneider · Mitsubishi · Omron · ABB · OPC-UA · MQTT"
-          },
-          {
-            role: "Supervisor Técnico Industrial | Automação, Elétrica e Redes Multiprotocolo",
-            company: "Hazop Engenharia Ltda.",
-            date: "Jul/2015 – Jun/2016 · 1 ano",
-            bullets: [
-              "Supervisão de equipes de campo e entregas elétricas/automação em grandes plantas terceirizadas (agroindústria, etanol, grãos, frigoríficos e bebidas — atendendo unidades como ADM, Bunge, Cargill, Petrópolis e Louis Dreyfus).",
-              "Troubleshooting multi-fabricante em subestações, malhas de controle, lógicas de CLP e protocolos (PROFINET, PROFIBUS, EtherNet/IP, DeviceNet, Modbus, HART, CANopen, BACnet, DNP3, IEC 61850 e IEC 60870-5-104).",
-              "Gestão de cronogramas, indicadores MTBF/MTTR, levantamentos de campo, viabilidade técnica, ensaios de isolamento/proteção, documentação As Built e conformidade NR-10, NR-12, NBR 5410 e NBR 14039."
-            ],
-            stack: "Supervisão Técnica · Redes Multiprotocolo · IEC 61850 · DNP3 · Subestações · MTBF/MTTR · As Built · NBR 5410/14039"
-          },
-          {
-            role: "Projetista Elétrico, de Controle e Automação Industrial",
-            company: "MDA Projetos (M.D.A. Montagens Industriais)",
-            date: "Jul/2012 – Dez/2012 · 6 meses",
-            bullets: [
-              "Elaboração de projetos executivos elétricos, de controle, automação, luminotécnica e SPDA em AutoCAD para plantas de grande porte (ADM, Bunge, Cargill, Grupo Petrópolis e Louis Dreyfus).",
-              "Cálculos de queda de tensão e curto-circuito, especificação de materiais, memoriais descritivos, suporte técnico em campo e consolidação de documentação As Built sob NR-10 e NBR 5410."
-            ],
-            stack: "AutoCAD · Projetos Elétricos Industriais · Diagramas de Controle · SPDA · Cálculos Elétricos · As Built"
-          },
-          {
-            role: "Líder Técnico de Projetos, Automação Industrial e Pré-Vendas B2B",
-            company: "Copen Serviços de Engenharia",
-            date: "Abr/2010 – Jul/2012 · Terceirizado",
-            bullets: [
-              "Condução de pré-vendas técnico e contratos B2B de alto valor: levantamentos de campo, estudos de viabilidade técnica, análises de custo-benefício (ROI), orçamentação e propostas técnicas.",
-              "Coordenação de equipes em campo, especificação de arquitetura elétrica/automação, supervisão de montagens, comissionamento de sistemas industriais e integração de frentes prediais de alto padrão."
-            ],
-            stack: "Solutions Engineering · Pré-vendas Técnico · Viabilidade & ROI · Liderança de Campo · Automação Industrial · Comissionamento"
-          },
-          {
-            role: "Técnico em Eletrotécnica, Cogeração de Energia e Automação",
-            company: "Usina Jaciara S.A.",
-            date: "Set/2010 – Dez/2011 · 1 ano e 4 meses",
-            bullets: [
-              "Operação e manutenção eletroeletrônica em planta sucroenergética contínua com foco em cogeração de energia a biomassa, subestações, ensaios de proteção, qualidade de energia e balanço energético.",
-              "Suporte técnico a Centros de Operações Integradas (COIs), telemetria, protocolos de energia e manutenção preventiva, preditiva e corretiva em baixa e média tensão sob NR-10."
-            ],
-            stack: "Cogeração a Biomassa · Subestações · Qualidade de Energia · COI · Telemetria · Manutenção Preditiva · NR-10"
-          }
-        ]
+        label: "OT/IT & Automação",
+        title: "Gabriel Soares — Arquitetura OT/IT & Automação Industrial",
+        role: "Arquiteto de Soluções OT/IT (ISA-95) · Automação Industrial (CLP/SCADA) · Redes Multiprotocolo · Segurança OT (ISA/IEC 62443)",
+        summary: "15 anos conectando plantas industriais de alta criticidade à engenharia de software moderna. Atuação agnóstica de fabricante do chão de fábrica à arquitetura backend, unindo 6 ecossistemas de CLP, 14 protocolos industriais, APIs REST e boas práticas de segmentação OT/IT, LGPD e modularização criptográfica (PQC).",
+        ogDescription: "15 anos em plantas críticas · 6 ecossistemas de CLP (IEC 61131-3) · 14 protocolos (PROFINET, OPC-UA, MQTT) · ISA-95 & IEC 62443.",
+        ogImage: `${BASE_URL}/assets/og-ot.png`,
+        shareUrl: `${BASE_URL}/ot`,
+        meta: "Trilha OT/IT · Exibindo competências"
       },
       backend: {
-        shortLabel: "Backend & APIs",
-        tag: "Trilha Backend & APIs",
-        expTag: "Engenharia de Software & Sistemas Críticos",
-        headline: "Engenheiro de Software Backend | Arquiteto de APIs REST, Integrações & Sistemas Críticos (OT/IT) | TypeScript, Python, PostgreSQL (RLS) & Automação",
-        summary: [
-          "Engenheiro de Software Backend e Arquiteto de Integrações focado em sistemas confiáveis, APIs REST, modelagem relacional segura e automação de processos ponta a ponta. Lidera a arquitetura técnica da Alta Tecnologias e desenvolve projetos independentes pela GWS Sistemas (TypeScript, Node.js, Python, Java, C#/.NET, PostgreSQL com RLS e n8n), priorizando qualidade, testes automatizados, adequação prática à LGPD e modularização criptográfica orientada à prontidão pós-quântica (PQC).",
-          "Combina graduação em Engenharia de Software pela UFMT (50% concluído, CR 7,98 e 870h comprovadas em Pesquisa e Extensão) a 15 anos de carreira comprovada em plantas industriais contínuas (Ambev, Usina Jaciara, Hazop), trazendo cultura de alta disponibilidade, confiabilidade operacional e diferencial raro em integração OT/IT (ISA-95, OPC-UA, MQTT, Modbus e diretrizes ISA/IEC 62443)."
-        ],
-        agnosticNote: "<strong>Diferencial de Engenharia Crítica:</strong> Além de entregas ágeis em TypeScript, Python, PostgreSQL e automação de fluxos (n8n/webhooks), trago 15 anos de vivência real em sistemas 24/7 onde falha significa parada operacional — unindo disciplina de testes, segurança de dados (RLS/LGPD/PQC) e domínio nativo de conectividade industrial OT/IT.",
-        skills: [
-          {
-            title: "Linguagens & Engenharia Backend",
-            chips: ["TypeScript", "Node.js", "Python", "Java", "C# / .NET", "C", "Arquitetura Limpa & Modular", "Testes Automatizados", "Git / GitHub"],
-            highlight: [0, 1, 2, 6, 7]
-          },
-          {
-            title: "APIs, Integrações & Automação de Fluxos",
-            chips: ["APIs REST", "OpenAPI / Swagger", "Webhooks", "Autenticação & RBAC", "n8n (Orquestração)", "Integrações ERP / CRM", "RPA", "MQTT", "OPC-UA", "Modbus TCP/RTU"],
-            highlight: [0, 1, 2, 4, 7, 8]
-          },
-          {
-            title: "Dados, Segurança Aplicacional & Conformidade",
-            chips: ["PostgreSQL", "Modelagem Relacional", "Row-Level Security (RLS)", "Pipelines de Dados", "Telemetria & Observabilidade", "Conformidade LGPD", "Cripto-agilidade & Prontidão PQC", "Governança de SLA"],
-            highlight: [0, 2, 3, 5, 6]
-          },
-          {
-            title: "Diferencial Raro — Convergência OT/IT & Indústria",
-            chips: ["ISA-95 / Modelo de Purdue", "ISA/IEC 62443 (Fundamentos)", "Segmentação OT/IT", "CLPs (IEC 61131-3)", "Redes Multiprotocolo (IEC 61784)", "PROFINET / EtherNet/IP", "IEC 61850 / DNP3", "MTBF / MTTR"],
-            highlight: [0, 1, 3, 4]
-          }
-        ],
-        experiences: [
-          {
-            current: true,
-            role: "Líder Técnico em Arquitetura de Sistemas, Backend e Automação",
-            company: "Alta Tecnologias",
-            date: "Jan/2026 – Atual · Remoto",
-            bullets: [
-              "Lidera a arquitetura e entrega ponta a ponta de sistemas web sob medida, portais operacionais e painéis de indicadores B2B sob governança de SLA.",
-              "Projeta e desenvolve APIs REST (OpenAPI/Swagger), webhooks e orquestração de fluxos ERP/CRM (n8n) em TypeScript, Node.js e Python.",
-              "Implementa modelagem PostgreSQL com controle de acesso em nível de linha (RLS/RBAC), testes automatizados, adequação prática à LGPD e modularização criptográfica visando cripto-agilidade (PQC) em módulos sensíveis."
-            ],
-            stack: "TypeScript · Node.js · Python · PostgreSQL (RLS) · APIs REST · OpenAPI · Webhooks · n8n · Testes Automatizados · LGPD · PQC"
-          },
-          {
-            current: true,
-            role: "Arquiteto de Software Backend, APIs e Engenharia de Dados (OT/IT)",
-            company: "GWS Sistemas (Consultoria Independente)",
-            date: "Abr/2021 – Atual · Remoto",
-            bullets: [
-              "Projeta e desenvolve APIs REST, serviços distribuídos, coletores de telemetria e pipelines de processamento de dados em Python, TypeScript, Java e C#/.NET.",
-              "Integra operações industriais a software corporativo via OPC-UA, MQTT e Modbus TCP/RTU, aplicando validação automatizada, segregação de acessos, conformidade LGPD e encapsulamento modular de criptografia (PQC).",
-              "Conduz pesquisa aplicada em engenharia de dados e motor de decisão automatizado (projeto S.I.O.E.I., submetido ao Programa Centelha MT)."
-            ],
-            stack: "Python · TypeScript · Java · C#/.NET · PostgreSQL · APIs REST · OPC-UA · MQTT · Pipelines de Dados · Validação Automatizada"
-          },
-          {
-            role: "Pesquisador Voluntário em Engenharia de Software (870h — Declarações SEI)",
-            company: "UFMT — Universidade Federal de Mato Grosso",
-            date: "Jul/2025 – Out/2026 · Acadêmico",
-            bullets: [
-              "Projeto de Pesquisa \"Moodle do Futuro: Navegação Simplificada e Aprendizagem Acessível\" (720h — Declaração SEI nº 9745624): arquitetura de software, usabilidade e evolução estrutural de plataforma educacional.",
-              "Projeto de Extensão \"Universidade em Ação: Ciência e Tecnologia para o Futuro\" (150h — Declaração SEI nº 9745646): disseminação técnica e engenharia aplicada."
-            ],
-            stack: "Engenharia de Software · Arquitetura Web · Usabilidade & Acessibilidade · Pesquisa Aplicada (UFMT)"
-          },
-          {
-            role: "Técnico em Automação Industrial, Redes OT e Confiabilidade (Sistemas Críticos 24/7)",
-            company: "Ambev S.A. — Cervejaria Cuiabá",
-            date: "Mar/2017 – Dez/2023 · 6 anos e 9 meses",
-            bullets: [
-              "Confiabilidade operacional e diagnóstico de falhas em sistemas automatizados contínuos, CLPs, IHMs e redes industriais (PROFINET, PROFIBUS, EtherNet/IP, DeviceNet, Modbus, AS-i, HART).",
-              "Governança rigorosa de alterações em ativos de campo (integridade operacional e fundamentos Modelo de Purdue / IEC 62443), análise de causa raiz (RCA) e melhoria contínua de disponibilidade (MTBF/MTTR)."
-            ],
-            stack: "Sistemas Críticos 24/7 · Redes OT · RCA · MTBF/MTTR · Integridade Operacional · IEC 62443 (Fundamentos)"
-          },
-          {
-            role: "Experiência Prévia em Automação, Redes Multiprotocolo e Projetos Industriais",
-            company: "Eletriforça · Hazop Engenharia · MDA Projetos · Copen · Usina Jaciara",
-            date: "Abr/2010 – Fev/2018",
-            bullets: [
-              "Eletriforça (Mar/2014 – Fev/2018) & Hazop Engenharia (Jul/2015 – Jun/2016): programação de controladores em 6 ecossistemas (IEC 61131-3), supervisão técnica em grandes plantas (ADM, Bunge, Cargill, Petrópolis, Louis Dreyfus) e diagnóstico de 14 protocolos industriais/energia (incluindo OPC-UA, MQTT, DNP3 e IEC 61850).",
-              "MDA Projetos (Jul/2012 – Dez/2012), Copen (Abr/2010 – Jul/2012) & Usina Jaciara (Set/2010 – Dez/2011): pré-vendas técnico B2B, viabilidade/ROI, projetos elétricos/controle em AutoCAD, cogeração a biomassa e suporte a telemetria/COI."
-            ],
-            stack: "IEC 61131-3 · 14 Protocolos OT/IT · Pré-vendas Técnico · Telemetria / COI · Documentação As Built"
-          }
-        ]
+        label: "Backend & APIs",
+        title: "Gabriel Soares — Engenharia Backend, APIs & Dados",
+        role: "Líder Técnico & Arquiteto Backend · APIs REST · Engenharia de Dados, Telemetria OT/IT & Automação de Processos",
+        summary: "Desenvolvimento e liderança técnica na arquitetura de sistemas B2B, APIs REST (OpenAPI/Swagger), pipelines de dados e coletores de telemetria industrial. Foco em PostgreSQL (RLS/RBAC), integrações ERP/CRM via webhooks e n8n, testes automatizados, LGPD e prontidão criptográfica (PQC).",
+        ogDescription: "APIs REST · Integrações · Telemetria & Portais Operacionais · TypeScript, Python, PostgreSQL (RLS), OpenAPI e n8n.",
+        ogImage: `${BASE_URL}/assets/og-backend.png`,
+        shareUrl: `${BASE_URL}/backend`,
+        meta: "Trilha Backend & APIs · Exibindo competências"
       }
     };
 
-    let currentTrack = "ot";
-    let activeLayerId = "l4";
+    const PURDUE_LAYERS = [
+      {
+        level: "L4 – L5",
+        name: "Corporativo, Backend, APIs & ERP/CRM",
+        pill: "IT / Cloud",
+        title: "Camada Corporativa, Portais Operacionais & Integrações",
+        desc: "Arquitetura de sistemas B2B, APIs REST documentadas, bancos relacionais com isolamento de acesso e automação de fluxos corporativos sob governança de SLA.",
+        tags: ["TypeScript", "Node.js", "Python", "Java", "C#/.NET", "APIs REST / OpenAPI", "PostgreSQL (RLS/RBAC)", "Webhooks", "n8n", "LGPD", "PQC"]
+      },
+      {
+        level: "L3.5",
+        name: "DMZ Industrial & Segmentação OT/IT",
+        pill: "IEC 62443",
+        title: "Zona Desmilitarizada & Boas Práticas de Segurança OT",
+        desc: "Separação lógica entre redes de automação e rede corporativa, controle rigoroso de alterações em ativos críticos, segregação de acessos e encapsulamento modular criptográfico.",
+        tags: ["Modelo de Purdue", "ISA/IEC 62443", "Segmentação OT/IT", "Segregação de Acessos", "Rastreabilidade", "Cripto-agilidade (PQC)"]
+      },
+      {
+        level: "L3",
+        name: "Operações, Telemetria & Mensageria",
+        pill: "ISA-95",
+        title: "Coletores de Dados, Pipelines & Indicadores de Confiabilidade",
+        desc: "Coleta estruturada de eventos de chão de fábrica, mensageria industrial, painéis de indicadores operacionais e análise de confiabilidade (MTBF/MTTR / RCA).",
+        tags: ["OPC-UA", "MQTT", "Pipelines de Dados", "Coletores de Telemetria", "COI", "RCA", "MTBF/MTTR", "Validação Automatizada"]
+      },
+      {
+        level: "L2",
+        name: "Controle, CLPs, IHMs & SCADA",
+        pill: "IEC 61131-3",
+        title: "Programação Multi-fabricante & Supervisão",
+        desc: "Desenvolvimento, migração, retrofit e troubleshooting nas 5 linguagens IEC 61131-3 (LD, FBD, ST, SFC e IL), telas de IHM e sistemas SCADA de operação contínua.",
+        tags: ["Siemens TIA Portal", "Rockwell Studio 5000", "Schneider EcoStruxure", "Mitsubishi GX Works", "Omron Sysmac / CX", "ABB Automation Builder", "IHM / SCADA"]
+      },
+      {
+        level: "L0 – L1",
+        name: "Chão de Fábrica, Energia & Redes de Campo",
+        pill: "IEC 61784",
+        title: "Instrumentação, Acionamentos, Subestações & 14 Protocolos",
+        desc: "Painéis de força e comando em baixa e média tensão, inversores de frequência, motores, sensores, atuadores, subestações, cogeração a biomassa e redes multiprotocolo.",
+        tags: ["PROFINET", "PROFIBUS-DP/PA", "EtherNet/IP", "DeviceNet", "Modbus RTU/TCP", "HART", "AS-i", "CANopen", "BACnet", "DNP3", "IEC 61850", "IEC 60870-5-104", "NR-10 / NR-12"]
+      }
+    ];
 
-    function renderArchitecture(layerId) {
-      activeLayerId = layerId;
-      const layersEl = document.getElementById("arch-layers");
-      const detailEl = document.getElementById("arch-detail");
+    const SKILL_GROUPS = [
+      {
+        title: "Automação Industrial & CLPs (IEC 61131-3)",
+        scope: "ot",
+        tags: ["LD (Ladder)", "FBD", "ST", "SFC", "IL", "Siemens TIA Portal", "Rockwell RSLogix / Studio 5000", "Schneider EcoStruxure", "Mitsubishi GX Works", "Omron Sysmac / CX-Programmer", "ABB Automation Builder", "IHM", "SCADA"]
+      },
+      {
+        title: "Redes Industriais & Protocolos (IEC 61784)",
+        scope: "ot",
+        tags: ["PROFINET", "PROFIBUS-DP/PA", "EtherNet/IP", "DeviceNet", "Modbus RTU/TCP", "HART", "AS-i", "CANopen", "BACnet", "DNP3", "IEC 61850", "IEC 60870-5-104", "OPC-UA", "MQTT"]
+      },
+      {
+        title: "Engenharia Backend, APIs & Dados",
+        scope: "backend",
+        tags: ["TypeScript", "Node.js", "Python", "Java", "C#/.NET", "APIs REST", "OpenAPI / Swagger", "PostgreSQL", "Modelagem Relacional", "RLS / RBAC", "Webhooks", "n8n", "Pipelines de Dados", "Testes Automatizados"]
+      },
+      {
+        title: "Segurança OT/IT, Conformidade & Normas",
+        scope: "security",
+        tags: ["ISA-95", "Modelo de Purdue", "ISA/IEC 62443", "Segmentação OT/IT", "LGPD", "Cripto-agilidade (PQC)", "NR-10", "NR-12", "NBR 5410", "NBR 14039", "As Built", "MTBF / MTTR / RCA"]
+      }
+    ];
 
-      layersEl.innerHTML = ARCHITECTURE_LAYERS.map(layer => `
-        <button type="button" class="arch-layer-btn ${layer.id === layerId ? "active" : ""}" role="tab" aria-selected="${layer.id === layerId}" onclick="renderArchitecture('${layer.id}')">
+    const EXPERIENCES = [
+      {
+        company: "Alta Tecnologias",
+        role: "Líder Técnico em Arquitetura de Sistemas, Backend e Automação",
+        period: "Jan/2026 – Atual · Remoto",
+        tracks: ["backend", "ot"],
+        summary: "Liderança técnica na arquitetura e entrega ponta a ponta de sistemas B2B, portais operacionais, painéis de indicadores e automação de processos sob governança de SLA.",
+        bullets: [
+          "Projeto e desenvolvimento de APIs REST (OpenAPI/Swagger), webhooks e serviços escaláveis em TypeScript, Node.js e Python.",
+          "Modelagem relacional em PostgreSQL com RLS/RBAC, adequação prática à LGPD e modularização criptográfica visando cripto-agilidade (PQC) em módulos sensíveis.",
+          "Orquestração de integrações ERP/CRM via n8n, testes automatizados, pré-vendas técnico, documentação de arquitetura e capacitação de equipes clientes."
+        ],
+        stack: ["TypeScript", "Node.js", "Python", "PostgreSQL (RLS)", "APIs REST", "OpenAPI", "Webhooks", "n8n", "LGPD", "PQC"]
+      },
+      {
+        company: "GWS Sistemas",
+        role: "Arquiteto de Software Backend, APIs e Engenharia de Dados (OT/IT)",
+        period: "Abr/2021 – Atual · Remoto",
+        tracks: ["backend", "ot"],
+        summary: "Consultoria independente (CNPJ ativo) voltada à arquitetura de sistemas distribuídos, engenharia de dados, coletores de telemetria e integrações críticas OT/IT.",
+        bullets: [
+          "Desenvolvimento de APIs REST, serviços backend e pipelines de ingestão/processamento de dados em Python, TypeScript, Java e C#/.NET.",
+          "Arquitetura de coletores e mensageria para integração OT/IT (OPC-UA, MQTT, Modbus TCP/RTU) com foco em rastreabilidade e alta disponibilidade.",
+          "Validação automatizada para sistemas críticos, segregação de acessos, conformidade prática à LGPD e liderança técnica do projeto S.I.O.E.I. (Programa Centelha MT)."
+        ],
+        stack: ["Python", "TypeScript", "Java", "C#/.NET", "PostgreSQL", "APIs REST", "OPC-UA", "MQTT", "Pipelines de Dados", "LGPD"]
+      },
+      {
+        company: "Ambev",
+        role: "Técnico em Automação Industrial, Redes OT e Confiabilidade",
+        period: "Mar/2017 – Nov/2023 · Cuiabá e Região",
+        tracks: ["ot"],
+        summary: "Sustentação da confiabilidade e disponibilidade de linhas industriais contínuas de alta criticidade (baixa e média tensão).",
+        bullets: [
+          "Manutenção especializada e troubleshooting em painéis de força e comando, inversores de frequência, motores, sensores, atuadores, malhas de controle, CLPs e IHMs.",
+          "Diagnóstico e estabilização de redes de campo envolvendo PROFINET, PROFIBUS-DP/PA, EtherNet/IP, DeviceNet, Modbus (RTU/TCP), AS-i e HART.",
+          "Controle de alterações em ativos OT (Modelo de Purdue / IEC 62443), paradas programadas, RCA, melhoria de MTBF/MTTR e atuação sob NR-10 e NR-12."
+        ],
+        stack: ["CLP", "IHM", "SCADA", "PROFINET", "PROFIBUS", "EtherNet/IP", "DeviceNet", "Modbus", "HART", "AS-i", "MTBF/MTTR", "NR-10/NR-12"]
+      },
+      {
+        company: "Eletriforça",
+        role: "Especialista em Automação Industrial, CLPs Multi-fabricante e Redes OT",
+        period: "Mar/2014 – Fev/2018 · Mato Grosso",
+        tracks: ["ot"],
+        summary: "Empresa própria (MEI) dedicada a projetos, comissionamento, retrofit e manutenção especializada em automação industrial agnóstica de fabricante.",
+        bullets: [
+          "Programação e migração de CLPs (IEC 61131-3: LD, FBD, ST, SFC, IL), IHMs e SCADA em Siemens, Rockwell, Schneider, Mitsubishi, Omron e ABB.",
+          "Infraestrutura, configuração e diagnóstico de redes multiprotocolo (PROFINET, PROFIBUS, EtherNet/IP, Modbus RTU/TCP, CANopen, OPC-UA e MQTT).",
+          "Montagem de painéis elétricos/automação, reparo e testes em placas eletrônicas, sensores e atuadores sob NR-10."
+        ],
+        stack: ["IEC 61131-3", "Siemens TIA Portal", "Rockwell Studio 5000", "Schneider", "Mitsubishi", "Omron", "ABB", "OPC-UA", "MQTT", "Modbus"]
+      },
+      {
+        company: "Hazop Engenharia Ltda.",
+        role: "Supervisor Técnico Industrial | Automação, Elétrica e Redes Multiprotocolo",
+        period: "Jul/2015 – Jun/2016 · Rondonópolis, MT",
+        tracks: ["ot"],
+        summary: "Supervisão técnica de equipes em campo e entrega de projetos elétricos e de automação em grandes plantas industriais (ADM, Bunge, Cargill, Petrópolis e Louis Dreyfus).",
+        bullets: [
+          "Troubleshooting avançado em falhas elétricas, subestações, malhas de controle, lógicas de CLP e redes (incluindo BACnet, DNP3, IEC 61850 e IEC 60870-5-104).",
+          "Gestão de cronogramas, equipes multidisciplinares e indicadores MTBF/MTTR em ambientes críticos.",
+          "Levantamento de campo, viabilidade técnica, custo-benefício, ensaios, relatórios, As Built e conformidade NR-10, NR-12, NBR 5410 e NBR 14039."
+        ],
+        stack: ["Supervisão Técnica", "Redes Multiprotocolo", "CLP/SCADA", "Subestações", "MTBF/MTTR", "As Built", "NR-10/NR-12", "NBR 5410/14039"]
+      },
+      {
+        company: "MDA Projetos",
+        role: "Projetista Elétrico, de Controle e Automação Industrial",
+        period: "Jul/2012 – Dez/2012 · Rondonópolis, MT",
+        tracks: ["ot"],
+        summary: "Projetos executivos elétricos, de controle e automação para implantação, ampliação e modernização de plantas industriais (ADM, Bunge, Cargill, Grupo Petrópolis e Louis Dreyfus).",
+        bullets: [
+          "Diagramas unifilares/trifilares e de comando em AutoCAD, infraestrutura de eletrocalhas/cabeamento, luminotécnica, SPDA e aterramento.",
+          "Cálculos de queda de tensão e curto-circuito, especificação de materiais, memoriais descritivos e documentação As Built."
+        ],
+        stack: ["AutoCAD", "Projetos Elétricos", "Diagramas de Controle", "SPDA", "Cálculos Elétricos", "As Built", "NBR 5410", "NR-10"]
+      },
+      {
+        company: "Copen Serviços de Engenharia",
+        role: "Líder Técnico de Projetos, Automação Industrial e Pré-Vendas B2B",
+        period: "Abr/2010 – Jul/2012 · Rondonópolis, MT",
+        tracks: ["ot", "backend"],
+        summary: "Referência técnica e liderança de equipe do levantamento técnico-comercial à execução e comissionamento em campo.",
+        bullets: [
+          "Pré-vendas técnico (Solutions Engineering), estudos de viabilidade, análise de ROI, orçamentação e suporte ao fechamento de contratos B2B de alto valor.",
+          "Especificação de arquitetura elétrica e de automação, supervisão de montagens, comissionamento e integração predial."
+        ],
+        stack: ["Solutions Engineering", "Pré-vendas Técnico", "ROI", "Orçamentação B2B", "Liderança Técnica", "Comissionamento", "NR-10"]
+      },
+      {
+        company: "Usina Jaciara S.A.",
+        role: "Técnico em Eletrotécnica, Cogeração de Energia e Automação",
+        period: "Set/2010 – Dez/2011 · Jaciara, MT",
+        tracks: ["ot"],
+        summary: "Operação e manutenção eletroeletrônica em planta sucroenergética contínua com cogeração a biomassa e subestações.",
+        bullets: [
+          "Estabilidade operacional em geração a biomassa, conexão à rede elétrica, ensaios de proteção, qualidade de energia e balanço energético.",
+          "Suporte técnico a COIs (Centros de Operações Integradas), rotinas de telemetria e manutenção em painéis de baixa e média tensão sob NR-10."
+        ],
+        stack: ["Cogeração a Biomassa", "Subestações", "Qualidade de Energia", "COI", "Telemetria", "Baixa e Média Tensão", "NR-10"]
+      }
+    ];
+
+    let activeTrack = "ot";
+    let activeLayerIndex = 1;
+    let activeFilter = "all";
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function syncTrackMeta(info) {
+      document.title = info.title;
+      const setMeta = (selector, value) => {
+        const el = document.querySelector(selector);
+        if (el) el.setAttribute("content", value);
+      };
+      setMeta('meta[property="og:title"]', info.title);
+      setMeta('meta[property="og:description"]', info.ogDescription);
+      setMeta('meta[property="og:image"]', info.ogImage);
+      setMeta('meta[property="og:image:secure_url"]', info.ogImage);
+      setMeta('meta[property="og:url"]', info.shareUrl);
+      setMeta('meta[name="twitter:title"]', info.title);
+      setMeta('meta[name="twitter:description"]', info.ogDescription);
+      setMeta('meta[name="twitter:image"]', info.ogImage);
+    }
+
+    function renderPurdue() {
+      const stack = document.getElementById("purdueLayers");
+      const detail = document.getElementById("purdueDetail");
+      stack.innerHTML = PURDUE_LAYERS.map((layer, idx) => `
+        <button type="button" class="layer-btn ${idx === activeLayerIndex ? "active" : ""}" data-layer="${idx}" role="tab" aria-selected="${idx === activeLayerIndex}">
           <span class="layer-level">${layer.level}</span>
-          <div class="layer-info">
-            <div class="layer-title">${layer.title}</div>
-            <div class="layer-sub">${layer.sub}</div>
-          </div>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          <span class="layer-name">${layer.name}</span>
+          <span class="layer-pill">${layer.pill}</span>
         </button>
       `).join("");
 
-      const selected = ARCHITECTURE_LAYERS.find(l => l.id === layerId) || ARCHITECTURE_LAYERS[0];
-      detailEl.innerHTML = `
+      const current = PURDUE_LAYERS[activeLayerIndex];
+      detail.innerHTML = `
         <div>
-          <div class="arch-detail-head">
-            <span class="arch-detail-badge">${selected.badge}</span>
-            <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted)">${selected.level}</span>
-          </div>
-          <h3>${selected.title}</h3>
-          <p>${selected.desc}</p>
+          <span class="kpi-tag">${current.level} · ${current.pill}</span>
+          <h3>${current.title}</h3>
+          <p>${current.desc}</p>
         </div>
-        <div class="arch-meta-box">
-          <strong>Aplicação Comprovada em Campo &amp; Produção</strong>
-          ${selected.evidence}
-        </div>
-        <div class="chip-group">
-          ${selected.tags.map((t, i) => `<span class="chip${i < 4 ? " highlight" : ""}">${t}</span>`).join("")}
+        <div class="tag-list">
+          ${current.tags.map((t) => `<span class="tag highlight">${t}</span>`).join("")}
         </div>
       `;
+
+      stack.querySelectorAll(".layer-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeLayerIndex = Number(btn.dataset.layer);
+          renderPurdue();
+        });
+      });
     }
 
-    function renderTrack(track) {
-      const cfg = DATA[track] || DATA.ot;
-      currentTrack = track;
-
-      document.getElementById("btn-ot").classList.toggle("active", track === "ot");
-      document.getElementById("btn-ot").setAttribute("aria-selected", String(track === "ot"));
-      document.getElementById("btn-backend").classList.toggle("active", track === "backend");
-      document.getElementById("btn-backend").setAttribute("aria-selected", String(track === "backend"));
-
-      document.getElementById("spec-track").textContent = cfg.shortLabel;
-      document.getElementById("hero-headline").textContent = cfg.headline;
-      document.getElementById("hero-summary").innerHTML = cfg.summary.map(p => `<p>${p}</p>`).join("");
-      document.getElementById("skills-tag").textContent = cfg.tag;
-      document.getElementById("exp-tag").textContent = cfg.expTag;
-      document.getElementById("agnostic-note").innerHTML = cfg.agnosticNote;
-
-      // Sync architecture default focus with track
-      renderArchitecture(track === "backend" ? "l4" : "l35");
-
-      // Render Skills
-      const skillsGrid = document.getElementById("skills-grid");
-      skillsGrid.innerHTML = cfg.skills.map(group => {
-        const chipsHtml = group.chips.map((c, idx) => {
-          const isHl = group.highlight && group.highlight.includes(idx);
-          return `<span class="chip${isHl ? " highlight" : ""}" data-chip="${c.toLowerCase()}">${c}</span>`;
-        }).join("");
-        const printText = group.chips.join(", ");
+    function renderSkills() {
+      const grid = document.getElementById("skillsGrid");
+      grid.innerHTML = SKILL_GROUPS.map((group) => {
+        const isMatch = activeFilter === "all" || group.scope === activeFilter;
+        const isTrackHighlight = activeFilter === "all" && (group.scope === activeTrack || group.scope === "security");
         return `
-          <div class="skill-card spotlight-card">
-            <h3>${group.title}</h3>
-            <div class="chip-group">${chipsHtml}</div>
-            <span class="skill-text-print">${printText}.</span>
-          </div>
+          <article class="skill-card ${isMatch ? "" : "dimmed"}">
+            <h3>
+              <span>${group.title}</span>
+              <span class="skill-scope">${group.scope === "ot" ? "OT / Campo" : group.scope === "backend" ? "IT / Software" : "Governança"}</span>
+            </h3>
+            <div class="tag-list">
+              ${group.tags.map((tag) => `<span class="tag ${isTrackHighlight ? "highlight" : ""}">${tag}</span>`).join("")}
+            </div>
+          </article>
         `;
       }).join("");
+    }
 
-      // Re-apply active skill search if any
-      const filterInput = document.getElementById("skill-filter");
-      if (filterInput && filterInput.value.trim()) {
-        filterSkills(filterInput.value);
-      } else {
-        const total = cfg.skills.reduce((acc, g) => acc + g.chips.length, 0);
-        document.getElementById("search-count").textContent = `${total} competências indexadas`;
-      }
-
-      // Render Experiences
-      const expList = document.getElementById("exp-list");
-      expList.innerHTML = cfg.experiences.map(item => `
-        <article class="exp-card spotlight-card${item.current ? " is-current" : ""}">
-          <div class="exp-header">
-            <div class="exp-role-wrap">
-              <span class="exp-role">${item.role}</span>
-              <span class="exp-company">${item.company}</span>
+    function renderExperience() {
+      const container = document.getElementById("experienceTimeline");
+      container.innerHTML = EXPERIENCES.map((exp) => {
+        const featured = exp.tracks.includes(activeTrack);
+        return `
+          <article class="exp-card ${featured ? "featured-track" : ""}">
+            <div class="exp-head">
+              <div>
+                <div class="exp-company">${exp.company}</div>
+                <div class="exp-role">${exp.role}</div>
+              </div>
+              <div class="exp-meta">${exp.period}</div>
             </div>
-            <span class="exp-date">${item.date}</span>
-          </div>
-          <ul class="exp-bullets">
-            ${item.bullets.map(b => `<li>${b}</li>`).join("")}
-          </ul>
-          <div class="exp-stack">${item.stack}</div>
-        </article>
-      `).join("");
-
-      bindSpotlights();
+            <p class="exp-summary">${exp.summary}</p>
+            <ul class="exp-bullets">
+              ${exp.bullets.map((b) => `<li>${b}</li>`).join("")}
+            </ul>
+            <div class="tag-list">
+              ${exp.stack.map((s) => `<span class="tag">${s}</span>`).join("")}
+            </div>
+          </article>
+        `;
+      }).join("");
     }
 
-    function filterSkills(rawQuery) {
-      const q = (rawQuery || "").trim().toLowerCase();
-      const cards = document.querySelectorAll("#skills-grid .skill-card");
-      let matches = 0;
-      let total = 0;
+    function setTrack(track, updateUrl = true) {
+      activeTrack = track === "backend" ? "backend" : "ot";
+      document.body.dataset.track = activeTrack;
 
-      cards.forEach(card => {
-        const chips = card.querySelectorAll(".chip");
-        let cardMatches = 0;
-        chips.forEach(chip => {
-          total++;
-          const txt = chip.getAttribute("data-chip") || "";
-          if (!q) {
-            chip.classList.remove("match", "muted");
-          } else if (txt.includes(q)) {
-            chip.classList.add("match");
-            chip.classList.remove("muted");
-            cardMatches++;
-            matches++;
-          } else {
-            chip.classList.remove("match");
-            chip.classList.add("muted");
-          }
-        });
-        card.classList.toggle("dimmed", Boolean(q) && cardMatches === 0);
+      const info = TRACK_DATA[activeTrack];
+      document.getElementById("heroRole").textContent = info.role;
+      document.getElementById("heroSummary").textContent = info.summary;
+      document.getElementById("profileTrack").textContent = info.label;
+      document.getElementById("skillsMeta").textContent = info.meta;
+
+      document.querySelectorAll(".track-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.setTrack === activeTrack);
       });
 
-      const countEl = document.getElementById("search-count");
-      if (!q) {
-        countEl.textContent = `${total} competências indexadas`;
-      } else {
-        countEl.textContent = matches > 0
-          ? `${matches} correspondência${matches > 1 ? "s" : ""} para "${rawQuery.trim()}"`
-          : `Nenhuma correspondência direta para "${rawQuery.trim()}"`;
+      if (updateUrl) {
+        syncTrackMeta(info);
+        if (history.replaceState) {
+          const url = new URL(window.location.href);
+          url.searchParams.set("trilha", activeTrack);
+          history.replaceState(null, "", url.toString());
+        }
       }
+
+      renderSkills();
+      renderExperience();
     }
 
-    function setTrack(track) {
-      renderTrack(track);
-      const url = new URL(window.location.href);
-      url.searchParams.set("trilha", track);
-      window.history.replaceState({}, "", url.toString());
-    }
-
-    function exportATS() {
-      const originalTitle = document.title;
-      document.title = currentTrack === "ot"
-        ? "CV_Gabriel_Weverton_Soares_OT_IT_Automacao_Industrial"
-        : "CV_Gabriel_Weverton_Soares_Backend_APIs_Integracoes";
-      window.print();
-      setTimeout(() => { document.title = originalTitle; }, 500);
-    }
-
-    function applyTheme(theme) {
-      document.documentElement.setAttribute("data-theme", theme);
-      const isLight = theme === "light";
-      document.getElementById("icon-sun").style.display = isLight ? "block" : "none";
-      document.getElementById("icon-moon").style.display = isLight ? "none" : "block";
-      try { localStorage.setItem("gws_theme", theme); } catch (e) {}
-    }
-
-    function toggleTheme() {
-      const cur = document.documentElement.getAttribute("data-theme") || "dark";
-      applyTheme(cur === "dark" ? "light" : "dark");
-    }
-
-    function showToast(msg) {
-      const t = document.getElementById("toast");
-      t.textContent = msg;
-      t.classList.add("show");
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
-    }
-
-    function copyEmail() {
-      const email = "gabriel.weverton.soares@gmail.com";
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(() => showToast("E-mail copiado: " + email));
-      } else {
-        showToast(email);
-      }
-    }
-
-    function copyTrackUrl() {
-      const url = `https://gabrielwsoares.vercel.app/?trilha=${currentTrack}`;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(() => showToast("Link copiado: " + url));
-      } else {
-        showToast(url);
-      }
-    }
-
-    function bindSpotlights() {
-      document.querySelectorAll(".spotlight-card").forEach(card => {
-        if (card.dataset.spotBound) return;
-        card.dataset.spotBound = "1";
-        card.addEventListener("mousemove", e => {
-          const rect = card.getBoundingClientRect();
-          card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-          card.style.setProperty("--my", `${e.clientY - rect.top}px`);
-        });
-      });
-    }
-
-    function initScrollFeatures() {
-      const bar = document.getElementById("scroll-progress");
-      const navLinks = Array.from(document.querySelectorAll(".nav-link"));
-      const sections = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
-
-      window.addEventListener("scroll", () => {
-        const scrollTop = window.scrollY;
-        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-        bar.style.width = maxScroll > 0 ? `${Math.min(100, (scrollTop / maxScroll) * 100)}%` : "0%";
-
-        let currentId = "";
-        sections.forEach(sec => {
-          if (scrollTop >= sec.offsetTop - 130) currentId = sec.id;
-        });
-        navLinks.forEach(a => {
-          a.classList.toggle("active", a.getAttribute("href") === `#${currentId}`);
-        });
-      }, { passive: true });
-
-      if ("IntersectionObserver" in window) {
-        const io = new IntersectionObserver(entries => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              io.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.08 });
-        document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-      } else {
-        document.querySelectorAll(".reveal").forEach(el => el.classList.add("is-visible"));
-      }
-    }
-
-    (function init() {
-      let savedTheme = "dark";
-      try {
-        savedTheme = localStorage.getItem("gws_theme") || "dark";
-      } catch (e) {}
-      applyTheme(savedTheme);
-
+    document.addEventListener("DOMContentLoaded", () => {
       const params = new URLSearchParams(window.location.search);
-      const q = (params.get("trilha") || "").toLowerCase();
-      renderTrack(q === "backend" ? "backend" : "ot");
-      initScrollFeatures();
-    })();
+      const paramTrack = params.get("trilha");
+      const initialTrack = paramTrack === "backend" ? "backend" : "ot";
+
+      document.querySelectorAll(".track-btn").forEach((btn) => {
+        btn.addEventListener("click", () => setTrack(btn.dataset.setTrack, true));
+      });
+
+      document.querySelectorAll(".filter-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          activeFilter = chip.dataset.filter;
+          document.querySelectorAll(".filter-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          renderSkills();
+        });
+      });
+
+      document.getElementById("btnPrintPdf").addEventListener("click", () => {
+        window.print();
+      });
+
+      document.getElementById("btnCopyEmail").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("gabriel.weverton.soares@gmail.com");
+          showToast("E-mail copiado: gabriel.weverton.soares@gmail.com");
+        } catch {
+          showToast("E-mail: gabriel.weverton.soares@gmail.com");
+        }
+      });
+
+      document.getElementById("btnShareTrack").addEventListener("click", async () => {
+        const shareUrl = TRACK_DATA[activeTrack].shareUrl;
+        try {
+          await navigator.clipboard.writeText(shareUrl);
+          showToast(`Link com card OG copiado: ${shareUrl}`);
+        } catch {
+          showToast(shareUrl);
+        }
+      });
+
+      renderPurdue();
+      setTrack(initialTrack, false);
+      if (paramTrack === "ot" || paramTrack === "backend") {
+        syncTrackMeta(TRACK_DATA[initialTrack]);
+      }
+    });
   </script>
 </body>
 </html>
